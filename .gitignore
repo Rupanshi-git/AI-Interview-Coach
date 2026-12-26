@@ -1,0 +1,61 @@
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Python virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables and API keys
+.env
+.env.*
+!.env.example
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# IDE settings
+.vscode/
+.idea/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# AI model weights
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+*.onnx
+models/downloaded/
+.cache/
+
+# Private user data
+uploads/
+recordings/
+data/private/
+
+# Local databases
+*.db
+*.sqlite3
+
+# Logs and temporary files
+*.log
+temp/
+tmp/
+
+# Testing and coverage
+.coverage
+htmlcov/
+
+# Build files
+build/
+dist/
+*.egg-info/
+
+# Operating system files
+.DS_Store
+Thumbs.db
