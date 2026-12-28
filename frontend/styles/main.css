@@ -1,0 +1,123 @@
+/* Day 2 — shared design system. Native Streamlit controls remain functional. */
+:root {
+  --purple: #62419A;
+  --deep: #392653;
+  --lavender: #E8DFF7;
+  --pastel: #F3EEFC;
+  --beige: #EFE3D3;
+  --cream: #FFFBF5;
+  --ink: #30263E;
+  --muted: #756B80;
+  --border: #E9E0EF;
+  --sage: #E3EBDD;
+  --shadow: 0 12px 38px rgba(58, 35, 85, .075);
+}
+.stApp {
+  background: radial-gradient(ellipse at 95% 0%, #e8dff7 0, transparent 42%),
+              linear-gradient(145deg, #fffbf5 0%, #fbf7f3 48%, #f3eefc 100%);
+  color: var(--ink);
+}
+[data-testid="stHeader"] { background: rgba(255,251,245,.84); }
+[data-testid="stSidebar"] { background: #f3eefc; border-right: 1px solid var(--border); }
+[data-testid="stSidebar"] .stButton button { justify-content: flex-start; text-align: left; }
+.block-container { max-width: 1220px; padding: 3rem 3rem 4rem; }
+h1, h2, h3 { color: var(--deep) !important; letter-spacing: -.035em; }
+h1 { font-weight: 750 !important; font-size: clamp(2rem, 4vw, 3.4rem) !important; }
+h2 { font-weight: 700 !important; }
+p, label, input, textarea, button { line-height: 1.5; }
+.page-intro { color: var(--muted); font-size: 1.05rem; margin: -.65rem 0 1.5rem; max-width: 770px; }
+.brand { display: flex; align-items: center; gap: 12px; color: var(--deep); font-size: 1.15rem; line-height: 1.1; margin-bottom: 13px; }
+.brand-icon { display: grid; place-items: center; width: 45px; height: 45px; border-radius: 15px; background: var(--purple); color: white; font-size: 25px; box-shadow: 0 8px 20px #62419a29; }
+.stButton button, [data-testid="stFormSubmitButton"] button {
+  border-radius: 13px; font-weight: 650; min-height: 44px;
+  padding: .55rem 1.10rem;
+  transition: background-color .18s ease, box-shadow .2s ease, transform .2s ease;
+}
+.stButton button[kind="primary"], [data-testid="stFormSubmitButton"] button[kind="primary"] {
+  background: var(--purple); border-color: var(--purple); color: white;
+}
+.stButton button[kind="primary"]:hover:not(:disabled),
+[data-testid="stFormSubmitButton"] button[kind="primary"]:hover:not(:disabled) {
+  background: var(--deep); border-color: var(--deep); color: white; box-shadow: 0 7px 18px #62419a30;
+}
+.stButton button[kind="secondary"] { background: rgba(255,255,255,.72); border-color: var(--border); color: var(--deep); }
+button:focus-visible, input:focus-visible, textarea:focus-visible { outline: 3px solid #9776cd !important; outline-offset: 2px; }
+.stButton button:disabled { opacity: .6; }
+.st-key-hero {
+  padding: clamp(1.2rem, 3.5vw, 3.2rem);
+  border: 1px solid #e7d9ef; border-radius: 32px;
+  background: linear-gradient(123deg,#fffaf3 8%,#f1e9fc 100%);
+  box-shadow: var(--shadow); margin-bottom: 1.4rem; overflow: hidden;
+}
+.eyebrow { font-size: .78rem; letter-spacing: .13em; text-transform: uppercase; color: var(--purple); font-weight: 750; margin-bottom: .85rem; }
+.hero-title { font-size: clamp(2.25rem, 4.2vw, 4.15rem) !important; line-height: 1.08 !important; margin: 0 0 .9rem !important; }
+.hero-title span { color: var(--purple); }
+.hero-copy { font-size: 1.08rem; color: var(--muted); max-width: 530px; margin: 0 0 .8rem; }
+.st-key-hero .stButton button { min-height: 49px; padding-inline: 1.4rem; }
+/* Abstract, original CSS illustration: no stock photos or external requests. */
+.hero-art { min-height: 290px; height: 100%; position: relative; display: grid; place-items: center; isolation: isolate; }
+.art-orb { width: 230px; height: 230px; border-radius: 50%; position: absolute; background: linear-gradient(145deg,#d9c5f3,#f7e5d5); box-shadow: inset 0 0 50px #ffffff66; z-index: -1; }
+.art-window { position: relative; width: min(250px, 78%); background: #fffdfb; border: 1px solid #e6d9ef; border-radius: 23px; padding: 19px; box-shadow: 0 22px 45px #62419a29; transform: rotate(-6deg) translateY(-10px); }
+.art-dots { display:flex; gap: 5px; margin-bottom: 15px; }
+.art-dots i { width: 7px; height: 7px; background: #d6c7e9; border-radius: 50%; }
+.art-paper { display: flex; align-items: center; gap: 12px; padding: 10px; background: #f5eefb; border-radius: 12px; }
+.art-avatar { background: var(--purple); color: white; border-radius: 11px; display:grid; place-items:center; width: 36px; height: 36px; font-size: 20px; flex-shrink:0; }
+.art-lines { flex: 1; }
+.art-lines b, .art-lines i, .art-chat i { display: block; background: #d9cce9; height: 5px; border-radius: 10px; margin: 5px 0; }
+.art-lines b { width: 80%; background: #8d72b8; height: 7px; }
+.art-lines i:last-child { width: 55%; }
+.art-line { margin: 12px 0; height: 7px; border-radius: 10px; background: #e3d9ee; width: 95%; }
+.art-line.short { width: 68%; }
+.art-tags { display: flex; gap: 6px; margin-top: 16px; }
+.art-tags i { width: 29%; height: 17px; border-radius: 10px; background: #e8dff7; }
+.art-tags i:nth-child(2) { background: #efe3d3; }
+.art-tags i:nth-child(3) { background: #e3ebdd; }
+.art-chat { display:flex; align-items:center; gap: 10px; position: absolute; right: 3%; bottom: 17px; max-width: 82%; padding: 13px 16px; background: #fff; border: 1px solid var(--border); border-radius: 17px; box-shadow: 0 12px 30px #62419a24; transform: rotate(4deg); }
+.art-chat span { font-size: 24px; color: var(--purple); }
+.art-chat b { font-size: .76rem; color: var(--deep); }
+.art-chat i { width: 80%; }
+.art-chat i:last-child { width: 45%; }
+.art-spark { position:absolute; top: 16px; right: 10%; font-size: 42px; color: #9c7dc5; }
+[class*="st-key-feature-"], .st-key-journey, .st-key-upload-card,
+.st-key-info-card, .st-key-review-summary, .st-key-candidate-preview,
+.st-key-progress-card, .st-key-results-empty, .st-key-empty-state,
+[data-testid="stForm"] {
+  border: 1px solid var(--border); border-radius: 23px;
+  background: rgba(255,255,255,.88); padding: 1.4rem;
+  box-shadow: var(--shadow);
+}
+[class*="st-key-feature-"] { min-height: 210px; transition: transform .22s ease, box-shadow .22s ease; }
+.st-key-feature-resume { background: #eee6fa; }
+.st-key-feature-setup { background: #f8efe3; }
+.st-key-feature-questions { background: #f4effb; }
+.st-key-feature-interview { background: #f5eddf; }
+.st-key-feature-feedback { background: #edf3e8; }
+.feature-icon { width: 44px; height: 44px; border-radius: 14px; display: grid; place-items: center; font-size: 25px; color: var(--purple); background: #ffffffb3; }
+.feature-title { margin: .85rem 0 .3rem !important; font-size: 1.2rem; }
+.feature-text { color: var(--muted); font-size: .95rem; min-height: 47px; }
+.status-pill { display: inline-block; font-size: .76rem; font-weight: 700; padding: .24rem .66rem; border-radius: 999px; }
+.status-pill.available { background: #e2ecdb; color: #36553a; }
+.status-pill.planned { background: #ede7f6; color: #66547b; }
+.st-key-journey { margin-top: .8rem; background: #fdf8ee; }
+.skill-list { display:flex; flex-wrap:wrap; gap: 8px; }
+.skill-chip { border: 1px solid #e1d5ee; border-radius: 999px; padding: .35rem .7rem; color: var(--deep); background: #f1eafa; font-size: .85rem; overflow-wrap: anywhere; }
+[data-testid="stFileUploaderDropzone"] { background: #f5effc; border: 2px dashed #c9b5e3; border-radius: 17px; padding: 1.5rem; }
+[data-testid="stFileUploaderDropzone"] button { border-radius: 10px; }
+[data-testid="stMetricValue"] { color: var(--purple); font-weight: 750; }
+[data-testid="stTextInput"] input, [data-testid="stTextArea"] textarea { border-radius: 10px; }
+@media (hover: hover) and (pointer: fine) {
+  [class*="st-key-feature-"]:hover { transform: translateY(-4px) scale(1.012); box-shadow: 0 20px 38px #62419a20; }
+}
+@media (max-width: 760px) {
+  .block-container { padding: 2.9rem 1rem 2rem; }
+  [data-testid="stHorizontalBlock"] { flex-wrap: wrap !important; gap: 1rem !important; }
+  [data-testid="stHorizontalBlock"] > [data-testid="stColumn"] { flex: 1 1 100% !important; min-width: 0 !important; width: 100% !important; }
+  .hero-art { min-height: 240px; }
+  .art-orb { width: 190px; height: 190px; }
+  .st-key-hero { border-radius: 23px; }
+  [class*="st-key-feature-"], [data-testid="stForm"] { min-height: 0; padding: 1rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition: none !important; animation: none !important; }
+  [class*="st-key-feature-"]:hover { transform: none; }
+}

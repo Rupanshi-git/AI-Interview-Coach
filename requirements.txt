@@ -1,1 +1,2 @@
 PyMuPDF==2.3
+-r requirements-frontend.txt

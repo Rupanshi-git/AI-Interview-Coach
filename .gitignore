@@ -63,3 +63,6 @@ Thumbs.db
 # Generated practice files and reports
 data/samples/*
 !data/samples/sample_resume.txt
+
+# Private resumes and candidate profiles
+data/private/

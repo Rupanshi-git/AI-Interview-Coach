@@ -1,0 +1,49 @@
+"""Session-local state; never put resume content in a shared cache."""
+import streamlit as st
+
+DEFAULTS = {
+    "page": "home",
+    "resume_result": None,
+    "resume_filename": None,
+    "resume_version": 0,
+    "review_data": None,
+    "candidate": None,
+    "interview_config": None,
+    "saved_profile": None,
+}
+
+def initialize_state():
+    for key, value in DEFAULTS.items():
+        if key not in st.session_state:
+            st.session_state[key] = value
+
+def go_to(page):
+    st.session_state.page = page
+    st.rerun()
+
+def accept_resume(result, filename):
+    """A successful new upload invalidates downstream decisions."""
+    st.session_state.resume_result = result
+    st.session_state.resume_filename = filename
+    st.session_state.resume_version += 1
+    for key in ("review_data", "candidate", "interview_config", "saved_profile"):
+        st.session_state[key] = None
+
+def accept_review(review_data, candidate):
+    st.session_state.review_data = review_data
+    st.session_state.candidate = candidate
+    st.session_state.interview_config = None
+    st.session_state.saved_profile = None
+
+def accept_setup(candidate, config):
+    st.session_state.candidate = candidate
+    st.session_state.interview_config = config
+    st.session_state.saved_profile = None
+
+def clear_session():
+    """Clear private session data, not any intentionally saved disk profiles."""
+    next_version = st.session_state.get("resume_version", 0) + 1
+    for key in list(st.session_state.keys()):
+        del st.session_state[key]
+    initialize_state()
+    st.session_state.resume_version = next_version
