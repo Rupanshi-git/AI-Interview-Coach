@@ -1,0 +1,16 @@
+Name: Alex
+Degree: B.Tech CSE
+Specialization: Artificial Intelligence and Machine Learning
+
+Technical Skills:
+Python, Machine Learning, NLP, SQL, Git
+
+Projects:
+1. Sign Language Translator
+2. Climate Stance Detection
+
+Experience:
+Fresher
+
+Target Role:
+AI/ML Engineer

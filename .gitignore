@@ -59,3 +59,7 @@ dist/
 # Operating system files
 .DS_Store
 Thumbs.db
+
+# Generated practice files and reports
+data/samples/*
+!data/samples/sample_resume.txt
