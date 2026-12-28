@@ -40,3 +40,24 @@ class ResumeReadError(InterviewCoachError):
     """Raised when resume content cannot be read."""
 
     pass
+
+
+
+class ProfileStorageError(InterviewCoachError):
+    """Base exception for candidate profile storage errors."""
+
+
+class ProfileNotFoundError(ProfileStorageError):
+    """Raised when a saved candidate profile does not exist."""
+
+
+class ProfileAlreadyExistsError(ProfileStorageError):
+    """Raised when a candidate profile already exists."""
+
+
+class InvalidProfileDataError(ProfileStorageError):
+    """Raised when stored candidate profile data is invalid."""
+
+
+class InvalidProfileIDError(ProfileStorageError):
+    """Raised when a candidate profile ID is invalid."""

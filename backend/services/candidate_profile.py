@@ -133,6 +133,13 @@ def create_candidate_profile(
     if projects is None:
         projects = []
 
+    normalized_interview_type = interview_type.strip()
+
+    if normalized_interview_type.casefold() == "hr":
+        normalized_interview_type = "HR"
+    else:
+        normalized_interview_type = normalized_interview_type.title()
+
     profile = {
         "name": clean_text(name),
 
@@ -151,9 +158,7 @@ def create_candidate_profile(
 
         "interview_preferences": {
             "difficulty": difficulty.strip().title(),
-
-            "interview_type": interview_type.strip().title(),
-
+            "interview_type": normalized_interview_type,
             "answer_mode": answer_mode.strip().title()
         }
     }
