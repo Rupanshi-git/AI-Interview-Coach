@@ -61,3 +61,27 @@ class InvalidProfileDataError(ProfileStorageError):
 
 class InvalidProfileIDError(ProfileStorageError):
     """Raised when a candidate profile ID is invalid."""
+
+
+class PDFExtractionError(ResumeReadError):
+    """Base exception for PDF text extraction failures."""
+
+
+class InvalidPDFError(PDFExtractionError):
+    """Raised when a PDF cannot be opened or parsed."""
+
+
+class PasswordProtectedPDFError(PDFExtractionError):
+    """Raised when a PDF requires a password."""
+
+
+class NoExtractableTextError(PDFExtractionError):
+    """Raised when a PDF contains no usable text."""
+
+
+class PDFPageLimitError(PDFExtractionError):
+    """Raised when a PDF exceeds the permitted page count."""
+
+
+class PDFTextLimitError(PDFExtractionError):
+    """Raised when extracted text exceeds the permitted limit."""
