@@ -85,3 +85,11 @@ class PDFPageLimitError(PDFExtractionError):
 
 class PDFTextLimitError(PDFExtractionError):
     """Raised when extracted text exceeds the permitted limit."""
+
+
+class ResumeParsingError(InterviewCoachError):
+    """Raised when resume information cannot be parsed."""
+
+
+class EmptyResumeTextError(ResumeParsingError):
+    """Raised when no usable resume text is available."""
