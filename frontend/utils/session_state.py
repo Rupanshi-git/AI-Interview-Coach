@@ -12,6 +12,7 @@ DEFAULTS = {
     "saved_profile": None,
     "interview_session": None,
     "evaluation_report": None,
+    "recent_question_sets": (),
 }
 
 def initialize_state():
@@ -44,6 +45,12 @@ def accept_setup(candidate, config):
     st.session_state.interview_config = config
     st.session_state.saved_profile = None
     clear_interview()
+
+def remember_question_set(fingerprints):
+    """Retain up to 12 generated sets across uploads and new interviews, in RAM."""
+    recent = st.session_state.get("recent_question_sets", ())
+    st.session_state.recent_question_sets = (*recent, tuple(fingerprints))[-12:]
+
 
 def clear_interview():
     st.session_state.interview_session = None

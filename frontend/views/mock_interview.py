@@ -2,9 +2,9 @@
 import streamlit as st
 from backend.models.question import CandidateContext, QuestionRequest, QUESTION_COUNTS
 from backend.models.interview_session import MAX_ANSWER_LENGTH
-from backend.services.question_service import QuestionService, LOCAL, HYBRID
+from backend.services.question_service import QuestionService, LOCAL, HYBRID, question_fingerprint
 from frontend.components.ui import page_heading, unavailable, skill_chips
-from frontend.utils.session_state import go_to, clear_interview
+from frontend.utils.session_state import go_to, clear_interview, remember_question_set
 
 SOURCE_LABELS = {"bank": "Question bank", "project": "Resume project", "llm": "AI-generated"}
 
@@ -33,6 +33,8 @@ def _lobby():
             count = st.selectbox("Number of questions", list(QUESTION_COUNTS), index=1, key="question-count")
             engine = st.radio("Question source", [LOCAL, HYBRID], key="question-engine",
                               help="The local question bank uses TF-IDF and skill/role matching. It does not call an API.")
+            st.caption("Questions rotate by relevance and recent practice. Unseen eligible questions are preferred; "
+                       "when the pool is exhausted, older questions return for revision.")
             consent = False
             if engine == HYBRID:
                 st.warning("Optional external API: your target role, up to 25 skill names and requested question settings "
@@ -46,8 +48,12 @@ def _lobby():
                     context = CandidateContext.from_review(review)
                     request = QuestionRequest.from_config(prefs, count)
                     with st.spinner("Preparing your questions…"):
-                        plan = QuestionService().generate(context, request, engine=engine, consent=consent)
+                        plan = QuestionService().generate(
+                            context, request, engine=engine, consent=consent,
+                            recent_question_sets=st.session_state.recent_question_sets, vary=True,
+                        )
                     st.session_state.interview_session = plan.start()
+                    remember_question_set(question_fingerprint(q) for q in plan.questions)
                     # Consent is only checked at the actual generation click.
                     st.rerun()
                 except ValueError as exc:
