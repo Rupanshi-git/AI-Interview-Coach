@@ -54,7 +54,7 @@ def _lobby():
                     st.error(str(exc))
                 except Exception:
                     st.error("Question generation could not start. Check the question bank and Phase 3 dependencies.")
-            st.caption("Answers stay in this browser session. No score or feedback is generated in Phase 3.")
+            st.caption("Local evaluation is available after completion. Answers remain session-local unless you explicitly choose optional external evaluation.")
     with right:
         with st.container(key="interview-context"):
             st.subheader("Your interview")
@@ -66,7 +66,7 @@ def _lobby():
 
 def _room(interview):
     q = interview.current_question
-    page_heading("Mock interview", "Focus on one question at a time. Your answers are not graded yet.")
+    page_heading("Mock interview", "Focus on one question at a time. Coaching feedback is available after you finish.")
     total = len(interview.questions)
     if interview.warning:
         st.warning(interview.warning)
@@ -116,7 +116,7 @@ def _room(interview):
             st.rerun()
 
 def _summary(interview):
-    page_heading("Practice completed.", "Review your responses before the evaluation phase is added.")
+    page_heading("Practice completed.", "Review your responses and discover what to practise next.")
     if interview.warning:
         st.warning(interview.warning)
     with st.container(key="interview-summary"):
@@ -126,7 +126,13 @@ def _summary(interview):
         c.metric("Skipped", interview.skipped_count)
         st.progress(interview.progress)
         st.caption("Completion measures answered or skipped questions, not answer quality.")
-        st.info("AI scoring and feedback are not implemented yet.")
+        if interview.answered_count:
+            if st.button("View results and feedback", type="primary", key="evaluate-interview"):
+                go_to("results")
+        else:
+            st.info("All questions were skipped. There are no answers to score.")
+            if st.button("View session report", key="evaluate-interview"):
+                go_to("results")
     st.subheader("Your responses")
     for index, q in enumerate(interview.questions, 1):
         with st.expander(f"Question {index} · {q.category} · {q.topic}"):
@@ -137,7 +143,7 @@ def _summary(interview):
             else:
                 st.caption("Skipped")
     with st.expander("Start another practice session"):
-        st.write("Starting again discards this session's questions and responses.")
+        st.write("Starting again discards this session's questions, responses and evaluation report.")
         if st.button("Start a new interview", type="primary", key="new-interview"):
             clear_interview()
             st.rerun()

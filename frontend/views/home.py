@@ -46,9 +46,9 @@ def render():
     with b:
         feature_card("◈", "Mock interviews", "A focused room for answering and reviewing interview questions.", "Available", "interview", "interview")
     with c:
-        feature_card("↗", "AI feedback", "Actionable feedback, strengths and areas for improvement.", "Planned", "feedback")
+        feature_card("↗", "AI feedback", "Review coaching scores, strengths and concrete next steps.", "Available", "feedback", "results")
     with st.container(key="journey"):
         st.subheader("Your preparation journey")
-        st.write("Upload your resume → Review your profile → Configure your interview → Practise")
+        st.write("Upload your resume → Review your profile → Configure your interview → Practise → Review feedback")
         if st.button("View preparation progress", key="home-progress"):
             go_to("progress")

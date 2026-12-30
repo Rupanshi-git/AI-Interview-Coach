@@ -4,7 +4,7 @@ from frontend.utils.profile_fields import preparation_steps
 from frontend.utils.session_state import go_to
 
 def render():
-    page_heading("Your preparation journey", "Track your actual preparation steps. Interview scores will appear after the AI evaluation module is implemented.")
+    page_heading("Your preparation journey", "Track your preparation steps and your latest interview coaching report.")
     steps = preparation_steps(
         st.session_state.resume_result is not None,
         st.session_state.review_data is not None,
@@ -40,4 +40,14 @@ def render():
             st.progress(interview.progress)
             if st.button("Review session" if interview.completed else "Resume interview", key="progress-current-interview"):
                 go_to("interview")
-        st.caption("AI scores and feedback will be added after the evaluation backend is implemented.")
+        if interview is not None and interview.completed:
+            report = st.session_state.evaluation_report
+            if report is not None and report.interview_id == interview.id:
+                if report.overall_score is not None:
+                    st.metric("Latest coaching score", f"{report.overall_score:g}/100")
+                    st.caption(f"{report.engine} · {report.answered_count} answered questions")
+                else:
+                    st.caption("No answered questions to score.")
+            if st.button("View results and feedback", key="progress-results"):
+                go_to("results")
+        st.caption("Only the current session is shown. Historical progress tracking is not implemented yet.")

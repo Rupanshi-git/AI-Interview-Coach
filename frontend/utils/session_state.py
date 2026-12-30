@@ -11,6 +11,7 @@ DEFAULTS = {
     "interview_config": None,
     "saved_profile": None,
     "interview_session": None,
+    "evaluation_report": None,
 }
 
 def initialize_state():
@@ -46,6 +47,7 @@ def accept_setup(candidate, config):
 
 def clear_interview():
     st.session_state.interview_session = None
+    st.session_state.evaluation_report = None
     for key in list(st.session_state.keys()):
         if isinstance(key, str) and key.startswith("answer-"):
             del st.session_state[key]

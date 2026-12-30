@@ -35,7 +35,7 @@ def render():
             except Exception as exc:
                 backend_error(exc)
         if st.session_state.interview_config is not None:
-            st.info("Your preparation is ready. Start a text interview with questions tailored to your profile. Evaluation will be added later.")
+            st.info("Your preparation is ready. Start a text interview with questions tailored to your profile. After finishing, review your coaching report.")
             if st.session_state.saved_profile is None:
                 st.caption("Saving creates a local profile file containing personal information. Keep data/private/ out of Git.")
                 if st.button("Save confirmed profile", key="save-profile"):

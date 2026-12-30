@@ -138,3 +138,49 @@ button:focus-visible, input:focus-visible, textarea:focus-visible { outline: 3px
 .st-key-question-card h2, .st-key-question-card h3 { line-height: 1.45; }
 .st-key-question-card textarea { min-height: 190px; }
 .st-key-interview-summary { background: #f7f2fc; }
+
+/* Phase 4 — polished, data-driven coaching report. */
+.st-key-evaluation-hero {
+  background: radial-gradient(ellipse at top left,#e4d6f9 0,transparent 50%),
+              linear-gradient(120deg,#fffaf3,#f3eefc);
+  border: 1px solid #e4d8ee; border-radius: 28px;
+  padding: clamp(1rem, 3vw, 2.3rem); box-shadow: var(--shadow);
+}
+.score-ring {
+  width: min(220px, 100%); aspect-ratio:1; margin: 0 auto;
+  display:grid; place-items:center; border-radius:50%;
+  background: conic-gradient(var(--purple) var(--ring-score), #e6dcef 0);
+  box-shadow: 0 14px 32px #62419a20;
+}
+.score-ring-inner {
+  width: 79%; aspect-ratio: 1; border-radius: 50%; background: #fffbf8;
+  display:flex; align-items:center; justify-content:center; flex-direction: column;
+  box-shadow: inset 0 2px 12px #62419a12; color: var(--deep);
+}
+.score-ring-inner strong {font-size: clamp(2rem,4vw,3.2rem); color: var(--purple); line-height: 1.1;}
+.score-ring-inner span { color:var(--muted); font-size:.9rem; }
+[class*="st-key-dimension-"], .st-key-evaluation-topics, .st-key-evaluation-strengths,
+.st-key-evaluation-practice, .st-key-evaluation-empty {
+  background:rgba(255,255,255,.91); border:1px solid var(--border);
+  border-radius:23px; padding:clamp(.9rem,2vw,1.4rem); box-shadow:var(--shadow);
+  transition: transform .2s ease,box-shadow .2s ease;
+}
+.st-key-dimension-concept_coverage { background:#eee6fa; }
+.st-key-dimension-relevance { background:#f8efe3; }
+.st-key-dimension-specificity { background:#edf3e8; }
+.st-key-dimension-structure { background:#f3eefb; }
+.st-key-evaluation-strengths {background:#edf3e8;}
+.st-key-evaluation-practice {background:#fdf5e7;}
+.report-bar-row {padding:.3rem 0 .55rem;}
+.report-bar-label {display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:.94rem;color:var(--deep);}
+.report-bar-label strong {overflow-wrap:anywhere;}
+.report-bar-label span {font-variant-numeric:tabular-nums;white-space:nowrap;color:var(--purple);font-weight:700}
+.report-track {height:9px;border-radius:99px;background:#e8e1ef;overflow:hidden;margin-top:8px;}
+.report-fill {height:100%;border-radius:99px;background:linear-gradient(90deg,#9c7cc7,var(--purple));}
+.report-bar-detail {color:var(--muted);font-size:.78rem;margin-top:4px}
+.report-copy {white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.65;color:var(--ink);margin:.25rem 0 .5rem;}
+@media (hover:hover) and (pointer:fine) {
+  [class*="st-key-dimension-"]:hover {transform:translateY(-4px);box-shadow:0 18px 34px #62419a20;}
+}
+@media (max-width:760px) {.score-ring {width:175px;}.st-key-evaluation-hero {border-radius:18px;}}
+@media (prefers-reduced-motion:reduce) {[class*="st-key-dimension-"]:hover {transform:none;}}

@@ -13,6 +13,7 @@ def render_navigation():
             ("review", "Candidate profile"),
             ("setup", "Interview setup"),
             ("interview", "Mock interview"),
+            ("results", "Results & feedback"),
             ("progress", "Preparation progress"),
         ]
         for page, title in pages:
@@ -25,7 +26,7 @@ def render_navigation():
         st.divider()
         st.caption("Local mode keeps practice in this session; saving a profile writes it to disk.")
         with st.expander("Privacy controls"):
-            st.write("Clear your current resume, draft profile, interview questions and answers. Profiles already saved to disk will not be deleted.")
+            st.write("Clear your current resume, draft profile, interview questions, answers and evaluation report. Profiles already saved to disk will not be deleted.")
             if st.button("Clear session", key="clear-session"):
                 clear_session()
                 st.rerun()

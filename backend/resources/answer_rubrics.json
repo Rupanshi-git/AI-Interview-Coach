@@ -1,0 +1,3576 @@
+{
+  "q001": {
+    "groups": [
+      {
+        "label": "Step-by-step procedure",
+        "phrases": [
+          "step by step",
+          "sequence of steps",
+          "instructions"
+        ]
+      },
+      {
+        "label": "Input and output",
+        "phrases": [
+          "input",
+          "output"
+        ]
+      },
+      {
+        "label": "Solving a problem",
+        "phrases": [
+          "solve a problem",
+          "solution",
+          "task"
+        ]
+      }
+    ],
+    "question_hash": "bf90bcd5d9be39a78f5846b905711d60b0361f558125f8dfce04f5fd624e0141"
+  },
+  "q002": {
+    "groups": [
+      {
+        "label": "Reproduce the bug",
+        "phrases": [
+          "reproduce",
+          "reproduction",
+          "steps to reproduce"
+        ]
+      },
+      {
+        "label": "Collect error evidence",
+        "phrases": [
+          "error message",
+          "stack trace",
+          "logs"
+        ]
+      },
+      {
+        "label": "Compare expected and actual behavior",
+        "phrases": [
+          "expected behavior",
+          "actual behavior",
+          "environment"
+        ]
+      }
+    ],
+    "question_hash": "5e6a09b493428d978894c4169c5f1680ecc9a2524b9c6a051297274cab525e6f"
+  },
+  "q003": {
+    "groups": [
+      {
+        "label": "Input data",
+        "phrases": [
+          "input",
+          "data provided"
+        ]
+      },
+      {
+        "label": "Processing or transformation",
+        "phrases": [
+          "process",
+          "transform",
+          "operation"
+        ]
+      },
+      {
+        "label": "Output result",
+        "phrases": [
+          "output",
+          "result"
+        ]
+      }
+    ],
+    "question_hash": "a5a4a64b9f1c37f763d4b63c9261c21053292822c70ab2f423269a26f5284cd8"
+  },
+  "q004": {
+    "groups": [
+      {
+        "label": "Expected results",
+        "phrases": [
+          "expected output",
+          "requirements",
+          "specification"
+        ]
+      },
+      {
+        "label": "Test normal and edge cases",
+        "phrases": [
+          "test cases",
+          "edge cases",
+          "boundary"
+        ]
+      },
+      {
+        "label": "Verify against evidence",
+        "phrases": [
+          "compare",
+          "assert",
+          "verify"
+        ]
+      }
+    ],
+    "question_hash": "9a060b328aaa95ffaf8a723e1b2eeaf8d56b4e6ca67ec6ca7ab0f25bd1b944df"
+  },
+  "q005": {
+    "groups": [
+      {
+        "label": "Modularity",
+        "phrases": [
+          "modularity",
+          "smaller functions",
+          "single responsibility"
+        ]
+      },
+      {
+        "label": "Reuse and maintainability",
+        "phrases": [
+          "reuse",
+          "maintainability",
+          "readability"
+        ]
+      },
+      {
+        "label": "Isolation and testing",
+        "phrases": [
+          "unit test",
+          "test independently",
+          "debug"
+        ]
+      }
+    ],
+    "question_hash": "b8fd04ca3ff814b7f8159beca372f1a1d64d6f7eaeacf18b534b4864ad17e2d7"
+  },
+  "q006": {
+    "groups": [
+      {
+        "label": "History of changes",
+        "phrases": [
+          "history",
+          "commits",
+          "track changes"
+        ]
+      },
+      {
+        "label": "Collaboration",
+        "phrases": [
+          "branches",
+          "merge",
+          "collaboration"
+        ]
+      },
+      {
+        "label": "Recovery",
+        "phrases": [
+          "revert",
+          "rollback",
+          "restore"
+        ]
+      }
+    ],
+    "question_hash": "349445402dd7b327f8ed6cb39a99588edd6d654c46d3d7a6c305b732d6c608f5"
+  },
+  "q007": {
+    "groups": [
+      {
+        "label": "Normal cases",
+        "phrases": [
+          "normal input",
+          "typical values",
+          "expected output"
+        ]
+      },
+      {
+        "label": "Boundary or empty input",
+        "phrases": [
+          "empty list",
+          "edge case",
+          "negative",
+          "zero"
+        ]
+      },
+      {
+        "label": "Assertions and invalid input",
+        "phrases": [
+          "assert",
+          "invalid input",
+          "exception"
+        ]
+      }
+    ],
+    "question_hash": "5b69ff39c3e80390fcd6e6b8efc20abd70611a6657413ccfdd2c9ddbcafb32bd"
+  },
+  "q008": {
+    "groups": [
+      {
+        "label": "Syntax or grammar",
+        "phrases": [
+          "invalid syntax",
+          "grammar",
+          "syntax error"
+        ]
+      },
+      {
+        "label": "Incorrect behavior",
+        "phrases": [
+          "logical error",
+          "wrong output",
+          "incorrect result"
+        ]
+      },
+      {
+        "label": "Detection",
+        "phrases": [
+          "interpreter",
+          "compiler",
+          "testing",
+          "debugging"
+        ]
+      }
+    ],
+    "question_hash": "9c59bae017269beba32f3d5b43435d7dc169e50991a4a6d678f0c306c69af2fe"
+  },
+  "q009": {
+    "groups": [
+      {
+        "label": "Reproduce empty input",
+        "phrases": [
+          "empty input",
+          "empty list",
+          "reproduce"
+        ]
+      },
+      {
+        "label": "Validate or handle boundary",
+        "phrases": [
+          "input validation",
+          "guard clause",
+          "default value",
+          "edge case"
+        ]
+      },
+      {
+        "label": "Regression test",
+        "phrases": [
+          "regression test",
+          "unit test",
+          "test empty"
+        ]
+      }
+    ],
+    "question_hash": "4509010dc097080232551e25e3f2f3bc746b81898a9a54b866a6b5d28f98b197"
+  },
+  "q010": {
+    "groups": [
+      {
+        "label": "Validation before logic",
+        "phrases": [
+          "validate input",
+          "input validation",
+          "guard clause"
+        ]
+      },
+      {
+        "label": "Separate responsibility",
+        "phrases": [
+          "separate functions",
+          "single responsibility",
+          "pure function"
+        ]
+      },
+      {
+        "label": "Independent tests",
+        "phrases": [
+          "unit tests",
+          "test validation",
+          "test separately"
+        ]
+      }
+    ],
+    "question_hash": "0d00815f9d6a7f9a5bd9afdf56b20fd2623301aeec2a952ce3ac7fbbd470105d"
+  },
+  "q011": {
+    "groups": [
+      {
+        "label": "Time complexity",
+        "phrases": [
+          "time complexity",
+          "runtime",
+          "big o"
+        ]
+      },
+      {
+        "label": "Space complexity",
+        "phrases": [
+          "space complexity",
+          "memory",
+          "memory cost"
+        ]
+      },
+      {
+        "label": "Workload trade-off",
+        "phrases": [
+          "benchmark",
+          "input size",
+          "trade off"
+        ]
+      }
+    ],
+    "question_hash": "e1c8c7d5274fd1ad5078ca24efac843656604ef579e4028f0ad8d41f7be43092"
+  },
+  "q012": {
+    "groups": [
+      {
+        "label": "Useful diagnostics",
+        "phrases": [
+          "logging",
+          "debugging",
+          "trace"
+        ]
+      },
+      {
+        "label": "Sensitive data minimization",
+        "phrases": [
+          "redact",
+          "mask",
+          "personal information",
+          "pii"
+        ]
+      },
+      {
+        "label": "Access and retention",
+        "phrases": [
+          "access control",
+          "retention",
+          "least privilege",
+          "log level"
+        ]
+      }
+    ],
+    "question_hash": "86144cfbd109527ef515a2ffd9ddba72a15cf571d111693d64ede2c07a24ed50"
+  },
+  "q013": {
+    "groups": [
+      {
+        "label": "Isolate dependency",
+        "phrases": [
+          "mock",
+          "stub",
+          "fake",
+          "dependency injection"
+        ]
+      },
+      {
+        "label": "Success and failure cases",
+        "phrases": [
+          "timeout",
+          "error response",
+          "failure"
+        ]
+      },
+      {
+        "label": "Deterministic tests and integration",
+        "phrases": [
+          "test independently",
+          "integration test",
+          "deterministic"
+        ]
+      }
+    ],
+    "question_hash": "1c639a10961c79bb22b5fb819d8c55ef370cecb4f445dcf474fc96a54fa23e70"
+  },
+  "q014": {
+    "groups": [
+      {
+        "label": "Review impact",
+        "phrases": [
+          "code review",
+          "dependencies",
+          "shared module"
+        ]
+      },
+      {
+        "label": "Regression checks",
+        "phrases": [
+          "unit tests",
+          "regression tests",
+          "ci"
+        ]
+      },
+      {
+        "label": "Compatibility and rollout",
+        "phrases": [
+          "backward compatibility",
+          "breaking change",
+          "rollback"
+        ]
+      }
+    ],
+    "question_hash": "4c50601c4f1bb6cf5d552528ce431f89964aa083a6c5ab3c875e1d173a86fad0"
+  },
+  "q015": {
+    "groups": [
+      {
+        "label": "Capture evidence",
+        "phrases": [
+          "logs",
+          "tracing",
+          "metrics",
+          "stack trace"
+        ]
+      },
+      {
+        "label": "Reproduce conditions",
+        "phrases": [
+          "reproduce",
+          "environment",
+          "concurrency",
+          "random seed"
+        ]
+      },
+      {
+        "label": "Hypothesis and regression",
+        "phrases": [
+          "instrument",
+          "hypothesis",
+          "regression test"
+        ]
+      }
+    ],
+    "question_hash": "8ad27314dbc0e81b749bca89b050ec436fedbdd774ed6bed032503c1e3713a61"
+  },
+  "q016": {
+    "groups": [
+      {
+        "label": "Identify duplication",
+        "phrases": [
+          "duplicate code",
+          "repeated logic",
+          "duplication"
+        ]
+      },
+      {
+        "label": "Refactor reusable boundaries",
+        "phrases": [
+          "shared function",
+          "extract",
+          "abstraction"
+        ]
+      },
+      {
+        "label": "Preserve behavior",
+        "phrases": [
+          "regression tests",
+          "unit tests",
+          "incremental"
+        ]
+      }
+    ],
+    "question_hash": "65e40c6db533f325b2c6dfa1b01d6a17003e88c380c345c34df3ec54d587ce5a"
+  },
+  "q017": {
+    "groups": [
+      {
+        "label": "Concurrency reproduction",
+        "phrases": [
+          "load test",
+          "concurrent requests",
+          "reproduce"
+        ]
+      },
+      {
+        "label": "Shared state analysis",
+        "phrases": [
+          "race condition",
+          "shared state",
+          "locks"
+        ]
+      },
+      {
+        "label": "Instrumentation and fix validation",
+        "phrases": [
+          "tracing",
+          "metrics",
+          "stress test"
+        ]
+      }
+    ],
+    "question_hash": "e09c4bcd7ec7e0211f9a8563aa8c1ff2f5477688a2e1ea28f601add409b48215"
+  },
+  "q018": {
+    "groups": [
+      {
+        "label": "Atomic state changes",
+        "phrases": [
+          "transaction",
+          "atomic",
+          "rollback"
+        ]
+      },
+      {
+        "label": "Dependency isolation",
+        "phrases": [
+          "circuit breaker",
+          "timeout",
+          "bulkhead"
+        ]
+      },
+      {
+        "label": "Retry and recovery",
+        "phrases": [
+          "idempotency",
+          "retry",
+          "compensation"
+        ]
+      }
+    ],
+    "question_hash": "17274dec3fef5a502123afa0f4986271e45c736a601381f4ca19b7fa84d79345"
+  },
+  "q019": {
+    "groups": [
+      {
+        "label": "Establish baseline",
+        "phrases": [
+          "baseline",
+          "before and after",
+          "metrics"
+        ]
+      },
+      {
+        "label": "Isolate variables",
+        "phrases": [
+          "controlled experiment",
+          "canary",
+          "rollback",
+          "ab test"
+        ]
+      },
+      {
+        "label": "Trace bottleneck",
+        "phrases": [
+          "profiling",
+          "distributed tracing",
+          "latency percentile"
+        ]
+      }
+    ],
+    "question_hash": "a3a1f1e2fc160183b35438207d4515bd90005f039dc3e6d135789b7b979d1994"
+  },
+  "q020": {
+    "groups": [
+      {
+        "label": "Define criteria",
+        "phrases": [
+          "requirements",
+          "latency",
+          "throughput",
+          "cost"
+        ]
+      },
+      {
+        "label": "Prototype and evidence",
+        "phrases": [
+          "prototype",
+          "benchmark",
+          "simulation"
+        ]
+      },
+      {
+        "label": "Risks and trade-offs",
+        "phrases": [
+          "trade off",
+          "assumptions",
+          "uncertainty"
+        ]
+      }
+    ],
+    "question_hash": "f714079e2f4685f87a3baab352a0baee44cff4163db589f5ce71ad0c4af42081"
+  },
+  "q021": {
+    "groups": [
+      {
+        "label": "Versioned format",
+        "phrases": [
+          "versioning",
+          "schema version",
+          "backward compatibility"
+        ]
+      },
+      {
+        "label": "Transition strategy",
+        "phrases": [
+          "dual read",
+          "dual write",
+          "adapter",
+          "migration"
+        ]
+      },
+      {
+        "label": "Validation and rollback",
+        "phrases": [
+          "validation",
+          "monitoring",
+          "rollback"
+        ]
+      }
+    ],
+    "question_hash": "1276d0ed7db057cb814225f7057fbf17713d3043ca8c0d879ad781b7745232b1"
+  },
+  "q022": {
+    "groups": [
+      {
+        "label": "Failure injection",
+        "phrases": [
+          "crash",
+          "failure injection",
+          "unexpected interruption"
+        ]
+      },
+      {
+        "label": "Recovery invariants",
+        "phrases": [
+          "replay",
+          "checkpoint",
+          "transaction",
+          "idempotency"
+        ]
+      },
+      {
+        "label": "Verify state",
+        "phrases": [
+          "consistency",
+          "invariants",
+          "assert",
+          "regression test"
+        ]
+      }
+    ],
+    "question_hash": "2508f16cf784e072c76b7cae4a14a8d600b23f1720fe1335f481816b9211cbb6"
+  },
+  "q023": {
+    "groups": [
+      {
+        "label": "Service objectives",
+        "phrases": [
+          "slo",
+          "service level objective",
+          "reliability target"
+        ]
+      },
+      {
+        "label": "Measure indicators",
+        "phrases": [
+          "sli",
+          "error rate",
+          "availability",
+          "latency"
+        ]
+      },
+      {
+        "label": "Monitoring and review",
+        "phrases": [
+          "error budget",
+          "monitoring",
+          "alert"
+        ]
+      }
+    ],
+    "question_hash": "ce0e4064244d1d4f858e74aeb5915a441a0fb56ba7068df0fe3027d09b342b0b"
+  },
+  "q024": {
+    "groups": [
+      {
+        "label": "Validation and errors",
+        "phrases": [
+          "validation",
+          "clear errors",
+          "error message"
+        ]
+      },
+      {
+        "label": "Compatibility",
+        "phrases": [
+          "versioning",
+          "backward compatibility",
+          "deprecation"
+        ]
+      },
+      {
+        "label": "Developer usability",
+        "phrases": [
+          "documentation",
+          "examples",
+          "contract",
+          "test"
+        ]
+      }
+    ],
+    "question_hash": "ade5556013353238782ef21e8ab75bf84d6c24dd7a205ea93f02d286c7a93dbc"
+  },
+  "q025": {
+    "groups": [
+      {
+        "label": "Role motivation",
+        "phrases": [
+          "interested",
+          "excited",
+          "motivation",
+          "passion"
+        ]
+      },
+      {
+        "label": "Relevant fit",
+        "phrases": [
+          "skills",
+          "experience",
+          "project",
+          "knowledge"
+        ]
+      },
+      {
+        "label": "Contribution or learning",
+        "phrases": [
+          "contribute",
+          "learn",
+          "grow"
+        ]
+      }
+    ],
+    "question_hash": "5c9d0013d3b33cce45c973e49c29d9a67483f6c51ed5a438281158f5bd88cc86"
+  },
+  "q026": {
+    "groups": [
+      {
+        "label": "Relevant background",
+        "phrases": [
+          "student",
+          "degree",
+          "experience",
+          "background"
+        ]
+      },
+      {
+        "label": "Specific skills",
+        "phrases": [
+          "skills",
+          "python",
+          "project",
+          "technical"
+        ]
+      },
+      {
+        "label": "Role connection",
+        "phrases": [
+          "role",
+          "contribute",
+          "goal"
+        ]
+      }
+    ],
+    "question_hash": "d4117d6297379aea04cc41c00d5662a285ab993a974a82d9de57541bca392e24"
+  },
+  "q027": {
+    "groups": [
+      {
+        "label": "Work conditions",
+        "phrases": [
+          "environment",
+          "team",
+          "collaboration",
+          "independent"
+        ]
+      },
+      {
+        "label": "Personal preference rationale",
+        "phrases": [
+          "because",
+          "helps",
+          "prefer"
+        ]
+      },
+      {
+        "label": "Constructive example",
+        "phrases": [
+          "example",
+          "project",
+          "communication",
+          "feedback"
+        ]
+      }
+    ],
+    "question_hash": "2d7f1c03ffed9a8fe9197d08068d96da6cd5f12bc25b5ca2bc52b741f3cb7962"
+  },
+  "q028": {
+    "groups": [
+      {
+        "label": "Concrete strength",
+        "phrases": [
+          "strength",
+          "problem solving",
+          "communication",
+          "adaptability"
+        ]
+      },
+      {
+        "label": "Evidence",
+        "phrases": [
+          "example",
+          "project",
+          "experience"
+        ]
+      },
+      {
+        "label": "Team contribution",
+        "phrases": [
+          "team",
+          "help",
+          "contribute"
+        ]
+      }
+    ],
+    "question_hash": "2acb435881fbda1f1dfa7ce5ff345b868cdfc82a78107c97dabbbfc486153546"
+  },
+  "q029": {
+    "groups": [
+      {
+        "label": "Skill being developed",
+        "phrases": [
+          "learning",
+          "skill",
+          "improve"
+        ]
+      },
+      {
+        "label": "Learning plan",
+        "phrases": [
+          "practice",
+          "course",
+          "study",
+          "project"
+        ]
+      },
+      {
+        "label": "Progress check",
+        "phrases": [
+          "progress",
+          "measure",
+          "feedback",
+          "goal"
+        ]
+      }
+    ],
+    "question_hash": "ffeed40b0883beecfcf9501ea128c601aa07e5f20993b7c3d5caf212b7b5fe79"
+  },
+  "q030": {
+    "groups": [
+      {
+        "label": "Onboarding",
+        "phrases": [
+          "learn",
+          "onboarding",
+          "understand"
+        ]
+      },
+      {
+        "label": "Delivery or responsibility",
+        "phrases": [
+          "task",
+          "deliver",
+          "contribute"
+        ]
+      },
+      {
+        "label": "Feedback and goals",
+        "phrases": [
+          "feedback",
+          "goal",
+          "expectations"
+        ]
+      }
+    ],
+    "question_hash": "0a0532d2856e4a5548f83d8efe5256fce2b91d0db580e63cc788c1ef377efadc"
+  },
+  "q031": {
+    "groups": [
+      {
+        "label": "Feedback preferences",
+        "phrases": [
+          "specific",
+          "constructive",
+          "feedback"
+        ]
+      },
+      {
+        "label": "Response to feedback",
+        "phrases": [
+          "listen",
+          "ask",
+          "clarify"
+        ]
+      },
+      {
+        "label": "Act and review",
+        "phrases": [
+          "improve",
+          "apply",
+          "follow up"
+        ]
+      }
+    ],
+    "question_hash": "c1780f7eb370600264af21e9200d62c90ef4f4c5be227bfcafd06b796a09fb99"
+  },
+  "q032": {
+    "groups": [
+      {
+        "label": "Role-related interest",
+        "phrases": [
+          "excited",
+          "interested",
+          "role"
+        ]
+      },
+      {
+        "label": "Reason",
+        "phrases": [
+          "because",
+          "motivation",
+          "enjoy"
+        ]
+      },
+      {
+        "label": "Application",
+        "phrases": [
+          "project",
+          "contribute",
+          "learn"
+        ]
+      }
+    ],
+    "question_hash": "6d860299f00e74e3a3b7401939f56e2be22b7d667cde4bc6991abf3c1dea0564"
+  },
+  "q033": {
+    "groups": [
+      {
+        "label": "Career direction",
+        "phrases": [
+          "career",
+          "goal",
+          "long term"
+        ]
+      },
+      {
+        "label": "Role alignment",
+        "phrases": [
+          "role",
+          "align",
+          "opportunity"
+        ]
+      },
+      {
+        "label": "Learning and contribution",
+        "phrases": [
+          "grow",
+          "learn",
+          "contribute"
+        ]
+      }
+    ],
+    "question_hash": "10be7b0355899fec515ef65bc572ddc73111305a7390b5aaf30134301aa17e31"
+  },
+  "q034": {
+    "groups": [
+      {
+        "label": "Prioritization",
+        "phrases": [
+          "priority",
+          "urgent",
+          "deadline"
+        ]
+      },
+      {
+        "label": "Learning plan",
+        "phrases": [
+          "schedule",
+          "practice",
+          "break down"
+        ]
+      },
+      {
+        "label": "Communication and adaptation",
+        "phrases": [
+          "communicate",
+          "adjust",
+          "feedback"
+        ]
+      }
+    ],
+    "question_hash": "0fe8e0ebdfd29b5517cccf6ff92aab583c9bb62005593e2963450f0815bc5119"
+  },
+  "q035": {
+    "groups": [
+      {
+        "label": "Clarify expectations",
+        "phrases": [
+          "clarify",
+          "expectations",
+          "discuss"
+        ]
+      },
+      {
+        "label": "Assess fit",
+        "phrases": [
+          "responsibilities",
+          "skills",
+          "goals"
+        ]
+      },
+      {
+        "label": "Adapt or escalate",
+        "phrases": [
+          "adapt",
+          "plan",
+          "manager"
+        ]
+      }
+    ],
+    "question_hash": "5b353edac83c4082c5d86ac1fb72168495f544874d5c741d10fe14b95864da8d"
+  },
+  "q036": {
+    "groups": [
+      {
+        "label": "Strengths and values",
+        "phrases": [
+          "strengths",
+          "values",
+          "interests"
+        ]
+      },
+      {
+        "label": "Evidence about role",
+        "phrases": [
+          "research",
+          "job description",
+          "team"
+        ]
+      },
+      {
+        "label": "Trade-off decision",
+        "phrases": [
+          "fit",
+          "trade off",
+          "priorities"
+        ]
+      }
+    ],
+    "question_hash": "10e2bea531f6ac5cf636a6853f898c67ca33aa282d5a128c62159ff1db95decc"
+  },
+  "q037": {
+    "groups": [
+      {
+        "label": "Honesty",
+        "phrases": [
+          "honest",
+          "transparent",
+          "acknowledge"
+        ]
+      },
+      {
+        "label": "Transferable knowledge",
+        "phrases": [
+          "related skill",
+          "experience",
+          "foundation"
+        ]
+      },
+      {
+        "label": "Learning plan",
+        "phrases": [
+          "learn",
+          "practice",
+          "plan"
+        ]
+      }
+    ],
+    "question_hash": "8bba3b943f0daeb6fe6e98488c2b7526122afd2d4dea200df709012d1b947964"
+  },
+  "q038": {
+    "groups": [
+      {
+        "label": "Listen and clarify",
+        "phrases": [
+          "listen",
+          "clarify",
+          "understand"
+        ]
+      },
+      {
+        "label": "Respond constructively",
+        "phrases": [
+          "thank",
+          "constructive",
+          "reflect"
+        ]
+      },
+      {
+        "label": "Action and follow-up",
+        "phrases": [
+          "improve",
+          "action",
+          "follow up"
+        ]
+      }
+    ],
+    "question_hash": "3673d649589e9ebd22c06c18a4db1888510f2da65c5f64361d18fced87247675"
+  },
+  "q039": {
+    "groups": [
+      {
+        "label": "Learn tools",
+        "phrases": [
+          "documentation",
+          "tutorial",
+          "training"
+        ]
+      },
+      {
+        "label": "Seek support",
+        "phrases": [
+          "mentor",
+          "ask",
+          "teammate"
+        ]
+      },
+      {
+        "label": "Apply and verify",
+        "phrases": [
+          "practice",
+          "small task",
+          "feedback"
+        ]
+      }
+    ],
+    "question_hash": "2490e36882c8676ede12b4cd60701dd993508a404076a38fb06eb41bc540db23"
+  },
+  "q040": {
+    "groups": [
+      {
+        "label": "Expectations and success",
+        "phrases": [
+          "expectations",
+          "success",
+          "performance"
+        ]
+      },
+      {
+        "label": "Team and workflow",
+        "phrases": [
+          "team",
+          "workflow",
+          "collaboration"
+        ]
+      },
+      {
+        "label": "Growth and priorities",
+        "phrases": [
+          "learning",
+          "priorities",
+          "goals"
+        ]
+      }
+    ],
+    "question_hash": "2596f70c96c7f74f41793c21eac34937248ce1200ff4f9aabf9b0166081cebd9"
+  },
+  "q041": {
+    "groups": [
+      {
+        "label": "Acknowledge conflict",
+        "phrases": [
+          "priorities",
+          "development goals",
+          "deadline"
+        ]
+      },
+      {
+        "label": "Discuss trade-offs",
+        "phrases": [
+          "communicate",
+          "manager",
+          "trade off"
+        ]
+      },
+      {
+        "label": "Agree on plan",
+        "phrases": [
+          "plan",
+          "compromise",
+          "revisit"
+        ]
+      }
+    ],
+    "question_hash": "3d53fd186e9ba6d7be27d12e0835a6b57f4f1b6f2436206c184af281ae514c13"
+  },
+  "q042": {
+    "groups": [
+      {
+        "label": "Assess impact",
+        "phrases": [
+          "evidence",
+          "risk",
+          "impact"
+        ]
+      },
+      {
+        "label": "Respectful discussion",
+        "phrases": [
+          "discuss",
+          "respect",
+          "manager"
+        ]
+      },
+      {
+        "label": "Decision and escalation",
+        "phrases": [
+          "alternatives",
+          "escalate",
+          "decision"
+        ]
+      }
+    ],
+    "question_hash": "a3bd18a818f09cecb5f6a4547d0d7a471c5a6cfa82f8e6225a97eb031267a3a5"
+  },
+  "q043": {
+    "groups": [
+      {
+        "label": "Clarify uncertainty",
+        "phrases": [
+          "uncertainty",
+          "requirements",
+          "scope"
+        ]
+      },
+      {
+        "label": "Break down and estimate",
+        "phrases": [
+          "estimate",
+          "milestones",
+          "prioritize"
+        ]
+      },
+      {
+        "label": "Manage expectations",
+        "phrases": [
+          "communicate",
+          "risks",
+          "adjust"
+        ]
+      }
+    ],
+    "question_hash": "03f24c119cdbfa5bef45e47ea04a18b00efafb18c4a50718d8c752de8a8be9eb"
+  },
+  "q044": {
+    "groups": [
+      {
+        "label": "Clarify stakeholder needs",
+        "phrases": [
+          "stakeholders",
+          "requirements",
+          "expectations"
+        ]
+      },
+      {
+        "label": "Prioritize trade-offs",
+        "phrases": [
+          "priority",
+          "scope",
+          "trade off"
+        ]
+      },
+      {
+        "label": "Agree and document",
+        "phrases": [
+          "agreement",
+          "compromise",
+          "document"
+        ]
+      }
+    ],
+    "question_hash": "0d0ae712db28d295e803ef43c993f36ec87b840f715f4dd398e74c67b33147b2"
+  },
+  "q045": {
+    "groups": [
+      {
+        "label": "Assess gap",
+        "phrases": [
+          "skill gap",
+          "skills",
+          "requirements"
+        ]
+      },
+      {
+        "label": "Learning plan",
+        "phrases": [
+          "training",
+          "learn",
+          "plan"
+        ]
+      },
+      {
+        "label": "Support and progress",
+        "phrases": [
+          "mentor",
+          "feedback",
+          "milestones"
+        ]
+      }
+    ],
+    "question_hash": "70b49c4376b12a1b8c4fa518fa1fa4d0c083968da2a891aa3e5b7794a2d2edb5"
+  },
+  "q046": {
+    "groups": [
+      {
+        "label": "Identify trade-offs",
+        "phrases": [
+          "trade off",
+          "impact",
+          "risk"
+        ]
+      },
+      {
+        "label": "Communicate clearly",
+        "phrases": [
+          "explain",
+          "transparent",
+          "communicate"
+        ]
+      },
+      {
+        "label": "Options and alignment",
+        "phrases": [
+          "alternatives",
+          "options",
+          "agreement"
+        ]
+      }
+    ],
+    "question_hash": "7ef53b51ba75caff867385e456bb97d4be77da2a1964aaba90a9e6c5bd97af44"
+  },
+  "q047": {
+    "groups": [
+      {
+        "label": "Clarify feedback",
+        "phrases": [
+          "clarify",
+          "feedback",
+          "understand"
+        ]
+      },
+      {
+        "label": "Align criteria",
+        "phrases": [
+          "priorities",
+          "expectations",
+          "goals"
+        ]
+      },
+      {
+        "label": "Discuss decision",
+        "phrases": [
+          "communicate",
+          "agreement",
+          "action"
+        ]
+      }
+    ],
+    "question_hash": "7fb9eeac154d4d63ea8565a47da406cf020f2b2dada3cc35f57a84837d41be2e"
+  },
+  "q048": {
+    "groups": [
+      {
+        "label": "Own decision",
+        "phrases": [
+          "responsibility",
+          "accountability",
+          "own"
+        ]
+      },
+      {
+        "label": "Analyze outcome",
+        "phrases": [
+          "outcome",
+          "root cause",
+          "feedback"
+        ]
+      },
+      {
+        "label": "Correct and learn",
+        "phrases": [
+          "improve",
+          "corrective action",
+          "learn"
+        ]
+      }
+    ],
+    "question_hash": "f762255980d3b6707337c8c817b9e27350270c29a2851c38a449d5541c645f3e"
+  },
+  "q049": {
+    "groups": [
+      {
+        "label": "New concept or challenge",
+        "phrases": [
+          "learned",
+          "learning",
+          "new concept"
+        ]
+      },
+      {
+        "label": "Application",
+        "phrases": [
+          "applied",
+          "implemented",
+          "used",
+          "practice"
+        ]
+      },
+      {
+        "label": "Outcome",
+        "phrases": [
+          "result",
+          "improved",
+          "completed"
+        ]
+      }
+    ],
+    "question_hash": "ff527f6fa91dd1a3934daf0a6ab6f8c17895f4dd0d42678c7c786fe4a9f741b8"
+  },
+  "q050": {
+    "groups": [
+      {
+        "label": "Different perspectives",
+        "phrases": [
+          "disagreed",
+          "different",
+          "approach"
+        ]
+      },
+      {
+        "label": "Collaborative action",
+        "phrases": [
+          "listen",
+          "discuss",
+          "compromise",
+          "agreed"
+        ]
+      },
+      {
+        "label": "Outcome",
+        "phrases": [
+          "resolved",
+          "result",
+          "learned"
+        ]
+      }
+    ],
+    "question_hash": "28adf97cb5f3dbc1717a6af2797c6e55dda3be7cc6936e584452450a683343b9"
+  },
+  "q051": {
+    "groups": [
+      {
+        "label": "Mistake and impact",
+        "phrases": [
+          "mistake",
+          "error",
+          "issue"
+        ]
+      },
+      {
+        "label": "Correction",
+        "phrases": [
+          "corrected",
+          "fixed",
+          "changed"
+        ]
+      },
+      {
+        "label": "Lesson",
+        "phrases": [
+          "learned",
+          "prevent",
+          "improved"
+        ]
+      }
+    ],
+    "question_hash": "b194922b3a4b493b0013d284218665c4958d1d2e139bb0fa33b0bc2e15016422"
+  },
+  "q052": {
+    "groups": [
+      {
+        "label": "Competing tasks",
+        "phrases": [
+          "deadline",
+          "responsibilities",
+          "priorities"
+        ]
+      },
+      {
+        "label": "Planning action",
+        "phrases": [
+          "prioritized",
+          "schedule",
+          "organized"
+        ]
+      },
+      {
+        "label": "Result",
+        "phrases": [
+          "completed",
+          "delivered",
+          "outcome"
+        ]
+      }
+    ],
+    "question_hash": "b4c723c8c8b03d05a64411ceb722de52f94a07ac8d0c59b11dc5a6039168cf49"
+  },
+  "q053": {
+    "groups": [
+      {
+        "label": "Teammate need",
+        "phrases": [
+          "difficult",
+          "confused",
+          "teammate"
+        ]
+      },
+      {
+        "label": "Teaching method",
+        "phrases": [
+          "explained",
+          "example",
+          "demonstrated"
+        ]
+      },
+      {
+        "label": "Understanding",
+        "phrases": [
+          "understood",
+          "improved",
+          "result"
+        ]
+      }
+    ],
+    "question_hash": "3f2130e131aa34a361a642b575e087e7274f64b5f1b770c596ea1ccaca233854"
+  },
+  "q054": {
+    "groups": [
+      {
+        "label": "Obstacle",
+        "phrases": [
+          "struggled",
+          "problem",
+          "stuck"
+        ]
+      },
+      {
+        "label": "Ask for support",
+        "phrases": [
+          "asked",
+          "help",
+          "mentor"
+        ]
+      },
+      {
+        "label": "Result",
+        "phrases": [
+          "learned",
+          "solved",
+          "completed"
+        ]
+      }
+    ],
+    "question_hash": "ef9dd2f877f94fdd0026a505419790e1d751ec5b8aa9860462c4772571ceb83e"
+  },
+  "q055": {
+    "groups": [
+      {
+        "label": "Feedback received",
+        "phrases": [
+          "feedback",
+          "suggestion",
+          "review"
+        ]
+      },
+      {
+        "label": "Action taken",
+        "phrases": [
+          "changed",
+          "applied",
+          "improved"
+        ]
+      },
+      {
+        "label": "Outcome",
+        "phrases": [
+          "result",
+          "better",
+          "learned"
+        ]
+      }
+    ],
+    "question_hash": "456bb833d3a3d1d90c4a46101c30ce26c832c8a086b7e99242731e33429bbca1"
+  },
+  "q056": {
+    "groups": [
+      {
+        "label": "Goal and context",
+        "phrases": [
+          "goal",
+          "target",
+          "objective"
+        ]
+      },
+      {
+        "label": "Plan and action",
+        "phrases": [
+          "plan",
+          "practice",
+          "steps",
+          "worked"
+        ]
+      },
+      {
+        "label": "Progress or outcome",
+        "phrases": [
+          "achieved",
+          "progress",
+          "result"
+        ]
+      }
+    ],
+    "question_hash": "8bf189e079c9f70250cf54b2e2cad9461c70b77755a045cffac6e4d1ac1b2efa"
+  },
+  "q057": {
+    "groups": [
+      {
+        "label": "Project setback",
+        "phrases": [
+          "problem",
+          "setback",
+          "failed"
+        ]
+      },
+      {
+        "label": "Change or recovery",
+        "phrases": [
+          "changed",
+          "adjusted",
+          "redesigned"
+        ]
+      },
+      {
+        "label": "Outcome",
+        "phrases": [
+          "result",
+          "improved",
+          "learned"
+        ]
+      }
+    ],
+    "question_hash": "ace478746890177a84951edb891a9b467b964b68da43a6c72eb3be9e6728a7c9"
+  },
+  "q058": {
+    "groups": [
+      {
+        "label": "Conflict context",
+        "phrases": [
+          "disagreed",
+          "conflict",
+          "different"
+        ]
+      },
+      {
+        "label": "Resolution actions",
+        "phrases": [
+          "listen",
+          "discuss",
+          "compromise"
+        ]
+      },
+      {
+        "label": "Outcome",
+        "phrases": [
+          "resolved",
+          "agreed",
+          "learned"
+        ]
+      }
+    ],
+    "question_hash": "a369719ce5a90b31e1c7cac7b4e47eaf64078a84056f49a5b535f129d696e47c"
+  },
+  "q059": {
+    "groups": [
+      {
+        "label": "Unrealistic estimate",
+        "phrases": [
+          "deadline",
+          "estimate",
+          "delay"
+        ]
+      },
+      {
+        "label": "Replanning",
+        "phrases": [
+          "prioritize",
+          "communicate",
+          "scope",
+          "plan"
+        ]
+      },
+      {
+        "label": "Result",
+        "phrases": [
+          "delivered",
+          "adjusted",
+          "result"
+        ]
+      }
+    ],
+    "question_hash": "5b009ddf97cb3eac5019ad57f0a6a4691c977502ad2df055a24d130f7061326e"
+  },
+  "q060": {
+    "groups": [
+      {
+        "label": "Assumption",
+        "phrases": [
+          "assumption",
+          "initial",
+          "hypothesis"
+        ]
+      },
+      {
+        "label": "Evidence",
+        "phrases": [
+          "data",
+          "evidence",
+          "test",
+          "analysis"
+        ]
+      },
+      {
+        "label": "Changed decision",
+        "phrases": [
+          "changed",
+          "revised",
+          "result"
+        ]
+      }
+    ],
+    "question_hash": "b0d3c770cffe7f56de38fc44be791ef930c8c98a485ea9fa282f24fe58076ab4"
+  },
+  "q061": {
+    "groups": [
+      {
+        "label": "Extra responsibility",
+        "phrases": [
+          "ownership",
+          "initiative",
+          "responsibility"
+        ]
+      },
+      {
+        "label": "Action",
+        "phrases": [
+          "volunteered",
+          "took",
+          "implemented",
+          "helped"
+        ]
+      },
+      {
+        "label": "Outcome",
+        "phrases": [
+          "result",
+          "impact",
+          "completed"
+        ]
+      }
+    ],
+    "question_hash": "bd43f9dabb7d7dcc949b0c3d2066b8a6d36ab451e3f7c11c1966e3e8b367ce11"
+  },
+  "q062": {
+    "groups": [
+      {
+        "label": "Audience context",
+        "phrases": [
+          "background",
+          "audience",
+          "nontechnical"
+        ]
+      },
+      {
+        "label": "Adapted explanation",
+        "phrases": [
+          "example",
+          "analogy",
+          "simplified",
+          "explained"
+        ]
+      },
+      {
+        "label": "Understanding",
+        "phrases": [
+          "understood",
+          "feedback",
+          "result"
+        ]
+      }
+    ],
+    "question_hash": "d28fcaee20e1ada2658d84bbf832e1f3718913de42c13c8913304bd9db4b9da4"
+  },
+  "q063": {
+    "groups": [
+      {
+        "label": "Learning gap",
+        "phrases": [
+          "new",
+          "unfamiliar",
+          "learn"
+        ]
+      },
+      {
+        "label": "Rapid learning action",
+        "phrases": [
+          "documentation",
+          "practice",
+          "asked",
+          "researched"
+        ]
+      },
+      {
+        "label": "Delivery",
+        "phrases": [
+          "finished",
+          "completed",
+          "delivered"
+        ]
+      }
+    ],
+    "question_hash": "2bb40badc4383ff0c92b401c9d3207353d5dfef670288a6d065129e48ef0fac4"
+  },
+  "q064": {
+    "groups": [
+      {
+        "label": "Weakness and feedback",
+        "phrases": [
+          "feedback",
+          "weakness",
+          "review"
+        ]
+      },
+      {
+        "label": "Improvement actions",
+        "phrases": [
+          "changed",
+          "practice",
+          "improved"
+        ]
+      },
+      {
+        "label": "Outcome",
+        "phrases": [
+          "result",
+          "learned",
+          "progress"
+        ]
+      }
+    ],
+    "question_hash": "e2eb01b052b96e0e6c48c7abef3bc60bcb6c26fd52729ba676fc5d30e1834c30"
+  },
+  "q065": {
+    "groups": [
+      {
+        "label": "Competing priorities",
+        "phrases": [
+          "priorities",
+          "uncertainty",
+          "trade off"
+        ]
+      },
+      {
+        "label": "Decision criteria",
+        "phrases": [
+          "evidence",
+          "risk",
+          "prioritized"
+        ]
+      },
+      {
+        "label": "Outcome and reflection",
+        "phrases": [
+          "result",
+          "learned",
+          "revisit"
+        ]
+      }
+    ],
+    "question_hash": "e8cf749dee98d237a94341c0e1b87643934d4ecf3ba8c537b7988d19a745ae38"
+  },
+  "q066": {
+    "groups": [
+      {
+        "label": "Unintended consequence",
+        "phrases": [
+          "consequence",
+          "impact",
+          "unexpected"
+        ]
+      },
+      {
+        "label": "Accountability and repair",
+        "phrases": [
+          "acknowledged",
+          "corrected",
+          "communicated"
+        ]
+      },
+      {
+        "label": "Outcome",
+        "phrases": [
+          "result",
+          "learned",
+          "prevent"
+        ]
+      }
+    ],
+    "question_hash": "deec5dcfa4f3c78014f62453b5972b1196ebc68e0f1733239ece35e30e9debff"
+  },
+  "q067": {
+    "groups": [
+      {
+        "label": "Influence without authority",
+        "phrases": [
+          "group",
+          "authority",
+          "team"
+        ]
+      },
+      {
+        "label": "Persuasion actions",
+        "phrases": [
+          "evidence",
+          "persuaded",
+          "discussed"
+        ]
+      },
+      {
+        "label": "Outcome",
+        "phrases": [
+          "agreed",
+          "adopted",
+          "result"
+        ]
+      }
+    ],
+    "question_hash": "4de28d66c1549e70f9f074163518903d6f9326dbc42b2ce42d1ea6548f9c01c0"
+  },
+  "q068": {
+    "groups": [
+      {
+        "label": "Conflict and trust",
+        "phrases": [
+          "conflict",
+          "trust",
+          "disagreed"
+        ]
+      },
+      {
+        "label": "Respectful advocacy",
+        "phrases": [
+          "listen",
+          "explained",
+          "alternative",
+          "compromise"
+        ]
+      },
+      {
+        "label": "Outcome",
+        "phrases": [
+          "resolved",
+          "agreement",
+          "result"
+        ]
+      }
+    ],
+    "question_hash": "128e36ac81ed9edfd7994c911c9da0f2079c7c0314758b0dbc7042ea357db216"
+  },
+  "q069": {
+    "groups": [
+      {
+        "label": "Contradicting evidence",
+        "phrases": [
+          "evidence",
+          "data",
+          "assumption"
+        ]
+      },
+      {
+        "label": "Change of approach",
+        "phrases": [
+          "changed",
+          "revised",
+          "adapted"
+        ]
+      },
+      {
+        "label": "Outcome",
+        "phrases": [
+          "result",
+          "improved",
+          "learned"
+        ]
+      }
+    ],
+    "question_hash": "16dfeefe27d11a5bfc2d172b52337f4e5070c9eac53ef73ca2bb2b701990d97d"
+  },
+  "q070": {
+    "groups": [
+      {
+        "label": "Setback and uncertainty",
+        "phrases": [
+          "setback",
+          "uncertainty",
+          "problem"
+        ]
+      },
+      {
+        "label": "Coordination and communication",
+        "phrases": [
+          "communicated",
+          "coordinated",
+          "plan"
+        ]
+      },
+      {
+        "label": "Recovery result",
+        "phrases": [
+          "recovered",
+          "delivered",
+          "learned"
+        ]
+      }
+    ],
+    "question_hash": "6c8fc662c47a32a11339a6bc5288c2f66733f5cd0e231bc48817018d5b579a28"
+  },
+  "q071": {
+    "groups": [
+      {
+        "label": "Shared failure",
+        "phrases": [
+          "failure",
+          "team",
+          "responsibility"
+        ]
+      },
+      {
+        "label": "Personal accountability",
+        "phrases": [
+          "owned",
+          "acknowledged",
+          "corrected"
+        ]
+      },
+      {
+        "label": "Learning and repair",
+        "phrases": [
+          "learned",
+          "improved",
+          "prevent"
+        ]
+      }
+    ],
+    "question_hash": "b076aebfdaca75bfbbbb4094b1e57588493c053fab68b94e4958a22ce358ca5b"
+  },
+  "q072": {
+    "groups": [
+      {
+        "label": "Risk and evidence",
+        "phrases": [
+          "risk",
+          "identified",
+          "evidence"
+        ]
+      },
+      {
+        "label": "Persuasion",
+        "phrases": [
+          "explained",
+          "persuaded",
+          "communicated"
+        ]
+      },
+      {
+        "label": "Mitigation outcome",
+        "phrases": [
+          "mitigated",
+          "addressed",
+          "result"
+        ]
+      }
+    ],
+    "question_hash": "4edfefa0e48b7d86794b6851ff3afb946684c7abbe92bed17c9c955dbfa7fb22"
+  },
+  "q073": {
+    "groups": [
+      {
+        "label": "List mutability",
+        "phrases": [
+          "list is mutable",
+          "lists are mutable",
+          "list can be changed",
+          "mutable list",
+          "lists can be modified"
+        ]
+      },
+      {
+        "label": "Tuple immutability",
+        "phrases": [
+          "tuple is immutable",
+          "tuples are immutable",
+          "immutable tuple",
+          "tuple cannot be changed",
+          "tuples cannot be modified"
+        ]
+      },
+      {
+        "label": "Syntax or usage",
+        "phrases": [
+          "square brackets",
+          "parentheses",
+          "ordered",
+          "hashable"
+        ]
+      }
+    ],
+    "question_hash": "d0f9a8eae1ff37eded5f2c525b48ffef9731e0c99b00c106b5481340297c95d3"
+  },
+  "q074": {
+    "groups": [
+      {
+        "label": "Defaults evaluated once",
+        "phrases": [
+          "evaluated once",
+          "definition time",
+          "function definition"
+        ]
+      },
+      {
+        "label": "Shared mutable object",
+        "phrases": [
+          "shared object",
+          "same list",
+          "mutated",
+          "mutable default"
+        ]
+      },
+      {
+        "label": "Safe default pattern",
+        "phrases": [
+          "none",
+          "create a new list",
+          "initialize inside",
+          "default factory"
+        ]
+      }
+    ],
+    "question_hash": "d0d8c53deb266035a26ec68135f37809eb98c9ddc1d0312ea2e19c72827d441d"
+  },
+  "q075": {
+    "groups": [
+      {
+        "label": "Profile memory",
+        "phrases": [
+          "memory profiling",
+          "tracemalloc",
+          "heap",
+          "allocation"
+        ]
+      },
+      {
+        "label": "Identify retained references",
+        "phrases": [
+          "reference",
+          "cache",
+          "global state",
+          "garbage collection"
+        ]
+      },
+      {
+        "label": "Bound and verify",
+        "phrases": [
+          "bounded cache",
+          "release",
+          "load test",
+          "monitor memory"
+        ]
+      }
+    ],
+    "question_hash": "b10f467e2624cc5d40d25e0e5469346001280354453c3803403bbd265da56354"
+  },
+  "q076": {
+    "groups": [
+      {
+        "label": "Supervised labels",
+        "phrases": [
+          "labeled data",
+          "labelled data",
+          "target labels",
+          "known labels"
+        ]
+      },
+      {
+        "label": "Unsupervised patterns",
+        "phrases": [
+          "unlabeled data",
+          "unlabelled data",
+          "clustering",
+          "patterns"
+        ]
+      },
+      {
+        "label": "Task examples",
+        "phrases": [
+          "classification",
+          "regression",
+          "clustering"
+        ]
+      }
+    ],
+    "question_hash": "95d54d9a3179415ad932fa832414d36c3ee0937699148b5dd4a0274d8c9450a0"
+  },
+  "q077": {
+    "groups": [
+      {
+        "label": "Leakage signal",
+        "phrases": [
+          "test information",
+          "validation leakage",
+          "data leakage",
+          "target leakage"
+        ]
+      },
+      {
+        "label": "Correct split",
+        "phrases": [
+          "train test split",
+          "group split",
+          "time split",
+          "split before"
+        ]
+      },
+      {
+        "label": "Fit preprocessing on train only",
+        "phrases": [
+          "training data only",
+          "fit on training",
+          "train only",
+          "pipeline"
+        ]
+      }
+    ],
+    "question_hash": "9c45a3279cfd04cd69032da5cdb7b8d8cf1c3276af6bc165b08fb80befe658b9"
+  },
+  "q078": {
+    "groups": [
+      {
+        "label": "Distribution monitoring",
+        "phrases": [
+          "distribution shift",
+          "drift",
+          "feature distribution"
+        ]
+      },
+      {
+        "label": "Delayed feedback",
+        "phrases": [
+          "delayed labels",
+          "proxy metrics",
+          "backtesting"
+        ]
+      },
+      {
+        "label": "Imbalance-sensitive metrics",
+        "phrases": [
+          "macro f1",
+          "precision recall",
+          "pr auc",
+          "per class"
+        ]
+      }
+    ],
+    "question_hash": "688c4312f48ea647d0d4a77fc9bde384d318528d4470e1c869dfb66c97c1eeff"
+  },
+  "q079": {
+    "groups": [
+      {
+        "label": "Train learns parameters",
+        "phrases": [
+          "training set",
+          "train the model",
+          "learn patterns"
+        ]
+      },
+      {
+        "label": "Independent test",
+        "phrases": [
+          "unseen data",
+          "test set",
+          "held out"
+        ]
+      },
+      {
+        "label": "Generalization check",
+        "phrases": [
+          "generalization",
+          "overfitting",
+          "evaluate performance"
+        ]
+      }
+    ],
+    "question_hash": "07afa213e98bfc885924b8132bc6d1bcfe24cce97b45f7a6a6a88c3ee04a63a8"
+  },
+  "q080": {
+    "groups": [
+      {
+        "label": "Interpretability",
+        "phrases": [
+          "interpretability",
+          "explainability",
+          "coefficients"
+        ]
+      },
+      {
+        "label": "Model flexibility",
+        "phrases": [
+          "nonlinear",
+          "interaction",
+          "tree based",
+          "linear"
+        ]
+      },
+      {
+        "label": "Validation trade-offs",
+        "phrases": [
+          "cross validation",
+          "performance",
+          "overfitting",
+          "training time"
+        ]
+      }
+    ],
+    "question_hash": "bae3a8e837205020f1c173daf04c6f9b1802b610613360df2ff1076c7758cf9c"
+  },
+  "q081": {
+    "groups": [
+      {
+        "label": "Leakage audit",
+        "phrases": [
+          "data leakage",
+          "target leakage",
+          "preprocessing"
+        ]
+      },
+      {
+        "label": "Split validation",
+        "phrases": [
+          "group split",
+          "time split",
+          "independent test",
+          "biased split"
+        ]
+      },
+      {
+        "label": "Robust generalization",
+        "phrases": [
+          "external validation",
+          "cross validation",
+          "holdout",
+          "distribution shift"
+        ]
+      }
+    ],
+    "question_hash": "a50e3a96967379695106db52c95d8bbb02cebac551f92113ec656e3ce958cdfe"
+  },
+  "q082": {
+    "groups": [
+      {
+        "label": "Non-linearity",
+        "phrases": [
+          "nonlinear",
+          "non linear",
+          "nonlinearity"
+        ]
+      },
+      {
+        "label": "Neuron output",
+        "phrases": [
+          "activation",
+          "neuron",
+          "output"
+        ]
+      },
+      {
+        "label": "Examples",
+        "phrases": [
+          "relu",
+          "sigmoid",
+          "tanh"
+        ]
+      }
+    ],
+    "question_hash": "f09e32f9281132ea29e3284010accbdc07ead8ac6d9fb3f35b02c80417ff7ba9"
+  },
+  "q083": {
+    "groups": [
+      {
+        "label": "Overfitting evidence",
+        "phrases": [
+          "training loss decreases",
+          "validation loss increases",
+          "high training",
+          "low validation",
+          "train validation gap"
+        ]
+      },
+      {
+        "label": "Underfitting evidence",
+        "phrases": [
+          "high training loss",
+          "high validation loss",
+          "both high",
+          "both poor"
+        ]
+      },
+      {
+        "label": "Mitigation or diagnosis",
+        "phrases": [
+          "regularization",
+          "model complexity",
+          "early stopping",
+          "more data"
+        ]
+      }
+    ],
+    "question_hash": "1e5dd4e10b629621ab2bd2fcedd85f5aea9dade5374759b78c21b293cfe17713"
+  },
+  "q084": {
+    "groups": [
+      {
+        "label": "Monitor gradients",
+        "phrases": [
+          "gradient norms",
+          "vanishing gradient",
+          "exploding gradient",
+          "gradient clipping"
+        ]
+      },
+      {
+        "label": "Optimization variables",
+        "phrases": [
+          "learning rate",
+          "optimizer",
+          "initialization"
+        ]
+      },
+      {
+        "label": "Data checks",
+        "phrases": [
+          "normalize",
+          "labels",
+          "data distribution",
+          "batch"
+        ]
+      }
+    ],
+    "question_hash": "26d5edcc08abe09bf22efec7e88207a03db30510af94abdedcda7147a92c10fd"
+  },
+  "q085": {
+    "groups": [
+      {
+        "label": "Split into units",
+        "phrases": [
+          "tokens",
+          "subwords",
+          "words",
+          "characters"
+        ]
+      },
+      {
+        "label": "Vocabulary mapping",
+        "phrases": [
+          "token ids",
+          "vocabulary",
+          "embedding"
+        ]
+      },
+      {
+        "label": "Model rationale",
+        "phrases": [
+          "sequence",
+          "language model",
+          "unknown words"
+        ]
+      }
+    ],
+    "question_hash": "b4979f647c25b59c7d919be0029a029b16c6b9cdd989701551f5eb260b4418a5"
+  },
+  "q086": {
+    "groups": [
+      {
+        "label": "Prompting baseline",
+        "phrases": [
+          "prompting",
+          "in context",
+          "few shot"
+        ]
+      },
+      {
+        "label": "Fine-tuning benefit",
+        "phrases": [
+          "domain specific",
+          "consistent behavior",
+          "task specific"
+        ]
+      },
+      {
+        "label": "Costs and validation",
+        "phrases": [
+          "training data",
+          "cost",
+          "evaluate",
+          "overfitting"
+        ]
+      }
+    ],
+    "question_hash": "e5f93c04965ebe400109866cf3222147f3696fb2c26c242ac9f72ac71d778e88"
+  },
+  "q087": {
+    "groups": [
+      {
+        "label": "Multilingual splits",
+        "phrases": [
+          "language split",
+          "stratified",
+          "held out",
+          "per language"
+        ]
+      },
+      {
+        "label": "Domain shift",
+        "phrases": [
+          "domain shift",
+          "external test",
+          "unseen domain"
+        ]
+      },
+      {
+        "label": "Class imbalance metrics",
+        "phrases": [
+          "macro f1",
+          "per class",
+          "class weights",
+          "precision recall"
+        ]
+      }
+    ],
+    "question_hash": "98138dee59ac9a52beb748b761db05b26fc97887dcbf4ef2862ce5466e127a44"
+  },
+  "q088": {
+    "groups": [
+      {
+        "label": "Local patterns",
+        "phrases": [
+          "edges",
+          "textures",
+          "local features"
+        ]
+      },
+      {
+        "label": "Sliding kernel",
+        "phrases": [
+          "kernel",
+          "filter",
+          "convolution"
+        ]
+      },
+      {
+        "label": "Feature maps",
+        "phrases": [
+          "feature map",
+          "activation",
+          "spatial"
+        ]
+      }
+    ],
+    "question_hash": "8c0d7cc1d8f2800a277adc1ce7e558fc2508ecd0bc2532248f9237aeffbb24f5"
+  },
+  "q089": {
+    "groups": [
+      {
+        "label": "Variation in training",
+        "phrases": [
+          "data augmentation",
+          "lighting variation",
+          "rotation"
+        ]
+      },
+      {
+        "label": "Robust representation",
+        "phrases": [
+          "normalization",
+          "landmarks",
+          "relative coordinates"
+        ]
+      },
+      {
+        "label": "Evaluation",
+        "phrases": [
+          "held out users",
+          "lighting conditions",
+          "test across",
+          "validation"
+        ]
+      }
+    ],
+    "question_hash": "376bd57ffb18fb8e537cd0cbd2cba5ebbbe201870db0d5f4913c6f54eee15348"
+  },
+  "q090": {
+    "groups": [
+      {
+        "label": "Accuracy metrics",
+        "phrases": [
+          "precision",
+          "recall",
+          "f1",
+          "accuracy"
+        ]
+      },
+      {
+        "label": "End-to-end performance",
+        "phrases": [
+          "latency",
+          "fps",
+          "throughput"
+        ]
+      },
+      {
+        "label": "Trade-off decision",
+        "phrases": [
+          "benchmark",
+          "real time",
+          "threshold",
+          "pareto"
+        ]
+      }
+    ],
+    "question_hash": "e6ccfda953782fcc57e84344254754565a9c175c0e77c1a1b92db25f438207e9"
+  },
+  "q091": {
+    "groups": [
+      {
+        "label": "Primary key uniqueness",
+        "phrases": [
+          "unique identifier",
+          "primary key identifies",
+          "unique row"
+        ]
+      },
+      {
+        "label": "Foreign key reference",
+        "phrases": [
+          "references",
+          "referenced table",
+          "foreign key links"
+        ]
+      },
+      {
+        "label": "Integrity",
+        "phrases": [
+          "referential integrity",
+          "relationship",
+          "constraint"
+        ]
+      }
+    ],
+    "question_hash": "dca4baa657e5060e139236fbe93ae243dbe1b8fe4f4ecaaa3176fc2b565489fb"
+  },
+  "q092": {
+    "groups": [
+      {
+        "label": "Query workload",
+        "phrases": [
+          "where clause",
+          "query plan",
+          "selectivity",
+          "frequent filters"
+        ]
+      },
+      {
+        "label": "Index choice",
+        "phrases": [
+          "composite index",
+          "b tree",
+          "column order",
+          "index"
+        ]
+      },
+      {
+        "label": "Write overhead",
+        "phrases": [
+          "write overhead",
+          "insert",
+          "update",
+          "benchmark"
+        ]
+      }
+    ],
+    "question_hash": "1f7be0d8051b44655bbe46adf804ca35a78d2548b4430f998101d5e4138bceec"
+  },
+  "q093": {
+    "groups": [
+      {
+        "label": "Measure query plan",
+        "phrases": [
+          "explain analyze",
+          "execution plan",
+          "slow query"
+        ]
+      },
+      {
+        "label": "Lock contention",
+        "phrases": [
+          "lock contention",
+          "blocking",
+          "transactions"
+        ]
+      },
+      {
+        "label": "Correctness and testing",
+        "phrases": [
+          "isolation",
+          "consistency",
+          "load test",
+          "index"
+        ]
+      }
+    ],
+    "question_hash": "cb8f901c382763390f764de78b847c810bc4495cfbec98dab1800461a04cd60b"
+  },
+  "q094": {
+    "groups": [
+      {
+        "label": "Combine related rows",
+        "phrases": [
+          "combine rows",
+          "join tables",
+          "related tables"
+        ]
+      },
+      {
+        "label": "Join condition",
+        "phrases": [
+          "matching keys",
+          "join condition",
+          "common column"
+        ]
+      },
+      {
+        "label": "Join variants",
+        "phrases": [
+          "inner join",
+          "left join",
+          "outer join"
+        ]
+      }
+    ],
+    "question_hash": "1b51ff23dd36faacc9f34dbf68718b0c6b6c1680bd2913338bf18dba05bec186"
+  },
+  "q095": {
+    "groups": [
+      {
+        "label": "Atomic group",
+        "phrases": [
+          "atomicity",
+          "all or nothing",
+          "transaction"
+        ]
+      },
+      {
+        "label": "Commit and rollback",
+        "phrases": [
+          "commit",
+          "rollback",
+          "undo"
+        ]
+      },
+      {
+        "label": "Consistency",
+        "phrases": [
+          "consistency",
+          "integrity",
+          "partial update"
+        ]
+      }
+    ],
+    "question_hash": "da247ca1b12320d4605231137efc06464d9ef353d4d63155ada5c4914464206b"
+  },
+  "q096": {
+    "groups": [
+      {
+        "label": "Isolation choice",
+        "phrases": [
+          "isolation level",
+          "serializable",
+          "repeatable read",
+          "read committed"
+        ]
+      },
+      {
+        "label": "Anomalies",
+        "phrases": [
+          "phantom read",
+          "dirty read",
+          "non repeatable read",
+          "lost update"
+        ]
+      },
+      {
+        "label": "Contention test",
+        "phrases": [
+          "concurrent test",
+          "lock",
+          "deadlock",
+          "booking conflict"
+        ]
+      }
+    ],
+    "question_hash": "43c43a62c7e35fe29bfe65cbf05de2048da8870811b29520e3026730363281b9"
+  },
+  "q097": {
+    "groups": [
+      {
+        "label": "Stack LIFO",
+        "phrases": [
+          "lifo",
+          "last in first out"
+        ]
+      },
+      {
+        "label": "Queue FIFO",
+        "phrases": [
+          "fifo",
+          "first in first out"
+        ]
+      },
+      {
+        "label": "Operations or use",
+        "phrases": [
+          "push",
+          "pop",
+          "enqueue",
+          "dequeue"
+        ]
+      }
+    ],
+    "question_hash": "56f557950e0c2c3c988d61ee7e097f9e7ac89673f3ec966a48630c6821061d31"
+  },
+  "q098": {
+    "groups": [
+      {
+        "label": "Hash average complexity",
+        "phrases": [
+          "constant time",
+          "o 1",
+          "hash collision"
+        ]
+      },
+      {
+        "label": "Tree ordering and complexity",
+        "phrases": [
+          "logarithmic",
+          "o log n",
+          "ordered",
+          "balance"
+        ]
+      },
+      {
+        "label": "Trade-offs",
+        "phrases": [
+          "range query",
+          "memory",
+          "worst case",
+          "hash"
+        ]
+      }
+    ],
+    "question_hash": "c208e1e6bdb8f1b71f07bd79480dbfe982268b29d666b27961ec8a10620c82ed"
+  },
+  "q099": {
+    "groups": [
+      {
+        "label": "Window strategy",
+        "phrases": [
+          "sliding window",
+          "deque",
+          "heap",
+          "balanced tree"
+        ]
+      },
+      {
+        "label": "Update and query",
+        "phrases": [
+          "insert",
+          "remove",
+          "expire",
+          "query"
+        ]
+      },
+      {
+        "label": "Complexity analysis",
+        "phrases": [
+          "amortized",
+          "logarithmic",
+          "time complexity",
+          "o n"
+        ]
+      }
+    ],
+    "question_hash": "8ce69c0fe6c2f5d5f2ec456c7807be24ac8148a86c8c20cd27471f7fbe080025"
+  },
+  "q100": {
+    "groups": [
+      {
+        "label": "Data and behavior grouping",
+        "phrases": [
+          "encapsulation",
+          "bind data",
+          "methods",
+          "class"
+        ]
+      },
+      {
+        "label": "Access control",
+        "phrases": [
+          "private",
+          "public",
+          "controlled access"
+        ]
+      },
+      {
+        "label": "Maintainability",
+        "phrases": [
+          "hide implementation",
+          "abstraction",
+          "protect data"
+        ]
+      }
+    ],
+    "question_hash": "b6efcb2da2d055133d8ebb9df07973f22834db70bde7739b5777c981c9f91970"
+  },
+  "q101": {
+    "groups": [
+      {
+        "label": "Inheritance is-a",
+        "phrases": [
+          "is a",
+          "inheritance",
+          "subclass"
+        ]
+      },
+      {
+        "label": "Composition has-a",
+        "phrases": [
+          "has a",
+          "composition",
+          "delegate"
+        ]
+      },
+      {
+        "label": "Coupling trade-off",
+        "phrases": [
+          "flexibility",
+          "coupling",
+          "reuse"
+        ]
+      }
+    ],
+    "question_hash": "60407aba86fb733a6d7f446166bdee0ed64efe003d788cc97abca11b98025ecd"
+  },
+  "q102": {
+    "groups": [
+      {
+        "label": "Identify tight coupling",
+        "phrases": [
+          "coupling",
+          "dependency",
+          "class hierarchy"
+        ]
+      },
+      {
+        "label": "Refactor contracts",
+        "phrases": [
+          "composition",
+          "interface",
+          "adapter",
+          "dependency injection"
+        ]
+      },
+      {
+        "label": "Preserve behavior",
+        "phrases": [
+          "regression tests",
+          "backward compatibility",
+          "incremental"
+        ]
+      }
+    ],
+    "question_hash": "e7682b3b1bec9485d125e5d6af64a1b27f34405d5b85ee9858c1916a346a7f28"
+  },
+  "q103": {
+    "groups": [
+      {
+        "label": "Resource URL",
+        "phrases": [
+          "route",
+          "url",
+          "path",
+          "endpoint"
+        ]
+      },
+      {
+        "label": "HTTP method",
+        "phrases": [
+          "get",
+          "post",
+          "put",
+          "delete",
+          "request"
+        ]
+      },
+      {
+        "label": "Request and response",
+        "phrases": [
+          "response",
+          "status code",
+          "client",
+          "server"
+        ]
+      }
+    ],
+    "question_hash": "1da482727189bd1932b8206d02e089ba72d71165427d091899cefd6eebe2eaa6"
+  },
+  "q104": {
+    "groups": [
+      {
+        "label": "Input schema",
+        "phrases": [
+          "validation",
+          "schema",
+          "required fields"
+        ]
+      },
+      {
+        "label": "Error contract",
+        "phrases": [
+          "status code",
+          "error response",
+          "clear error"
+        ]
+      },
+      {
+        "label": "Test behavior",
+        "phrases": [
+          "unit test",
+          "invalid input",
+          "documentation"
+        ]
+      }
+    ],
+    "question_hash": "3ebdb1f949be30974e76ce73a997f0bfa91d1a83907eea972d0dc346bfb1fc5d"
+  },
+  "q105": {
+    "groups": [
+      {
+        "label": "Idempotency key",
+        "phrases": [
+          "idempotency key",
+          "unique request",
+          "key"
+        ]
+      },
+      {
+        "label": "Atomic deduplication",
+        "phrases": [
+          "unique constraint",
+          "transaction",
+          "duplicate",
+          "atomic"
+        ]
+      },
+      {
+        "label": "Retry response",
+        "phrases": [
+          "retry",
+          "return same response",
+          "stored result"
+        ]
+      }
+    ],
+    "question_hash": "c6035dd51262e557d56eb2049097148bca01fdf2c2a12108f017ea3035dd6e1d"
+  },
+  "q106": {
+    "groups": [
+      {
+        "label": "State represents information",
+        "phrases": [
+          "state",
+          "stored value",
+          "current value"
+        ]
+      },
+      {
+        "label": "UI updates",
+        "phrases": [
+          "rerender",
+          "render",
+          "update"
+        ]
+      },
+      {
+        "label": "Persistence and events",
+        "phrases": [
+          "interaction",
+          "event",
+          "session"
+        ]
+      }
+    ],
+    "question_hash": "98e9e1937b4c62628da9c6b810389158613452611cf2557a0df4fb84d202aede"
+  },
+  "q107": {
+    "groups": [
+      {
+        "label": "Accessibility",
+        "phrases": [
+          "label",
+          "keyboard",
+          "screen reader",
+          "aria"
+        ]
+      },
+      {
+        "label": "Validation",
+        "phrases": [
+          "input validation",
+          "error message",
+          "required"
+        ]
+      },
+      {
+        "label": "Feedback and tests",
+        "phrases": [
+          "focus",
+          "feedback",
+          "test",
+          "accessible"
+        ]
+      }
+    ],
+    "question_hash": "e7d110def05e680e236d3dbd85a5ddd95f43cc0df5f8360285d93096b15c99de"
+  },
+  "q108": {
+    "groups": [
+      {
+        "label": "Measure performance",
+        "phrases": [
+          "profiling",
+          "performance metrics",
+          "latency"
+        ]
+      },
+      {
+        "label": "Isolate state/render",
+        "phrases": [
+          "rerender",
+          "state",
+          "network",
+          "bundle"
+        ]
+      },
+      {
+        "label": "Accessibility regression",
+        "phrases": [
+          "keyboard",
+          "screen reader",
+          "accessibility test"
+        ]
+      }
+    ],
+    "question_hash": "e8039206c9c0015e382c5a4816f7663b9b030a39c46329c2ee75c243e1876946"
+  },
+  "q109": {
+    "groups": [
+      {
+        "label": "Process address space",
+        "phrases": [
+          "separate memory",
+          "address space",
+          "process"
+        ]
+      },
+      {
+        "label": "Thread shared memory",
+        "phrases": [
+          "shared memory",
+          "same process",
+          "threads share"
+        ]
+      },
+      {
+        "label": "Scheduling and overhead",
+        "phrases": [
+          "context switch",
+          "thread overhead",
+          "concurrency"
+        ]
+      }
+    ],
+    "question_hash": "dadbd3c38330281a6a040cb7d6c137f79786420928b035c763ef0aeda756161b"
+  },
+  "q110": {
+    "groups": [
+      {
+        "label": "Concurrent shared access",
+        "phrases": [
+          "shared data",
+          "concurrent access",
+          "interleaving"
+        ]
+      },
+      {
+        "label": "Critical section protection",
+        "phrases": [
+          "lock",
+          "mutex",
+          "semaphore",
+          "synchronization"
+        ]
+      },
+      {
+        "label": "Testing or atomicity",
+        "phrases": [
+          "atomic",
+          "critical section",
+          "test concurrency"
+        ]
+      }
+    ],
+    "question_hash": "cf9979504a209ebfee57838e2112c9730b09e54b88012d15500495747be15f81"
+  },
+  "q111": {
+    "groups": [
+      {
+        "label": "Deadlock conditions",
+        "phrases": [
+          "deadlock",
+          "circular wait",
+          "lock ordering"
+        ]
+      },
+      {
+        "label": "Starvation avoidance",
+        "phrases": [
+          "starvation",
+          "fairness",
+          "priority"
+        ]
+      },
+      {
+        "label": "Producer-consumer design",
+        "phrases": [
+          "bounded buffer",
+          "semaphore",
+          "condition variable",
+          "queue"
+        ]
+      }
+    ],
+    "question_hash": "f1f34a628bb4437e0647baa1d2908b9709466e6aa913806d5802221f1530e799"
+  },
+  "q112": {
+    "groups": [
+      {
+        "label": "Detect nulls",
+        "phrases": [
+          "isna",
+          "isnull",
+          "missing values",
+          "null"
+        ]
+      },
+      {
+        "label": "Quantify missingness",
+        "phrases": [
+          "count",
+          "percentage",
+          "missingness"
+        ]
+      },
+      {
+        "label": "Inspect patterns",
+        "phrases": [
+          "columns",
+          "rows",
+          "pattern",
+          "visualize"
+        ]
+      }
+    ],
+    "question_hash": "fed0fce9c3803a5541c4e5197a7cdf1257924143b604f35f34340dd584a0123a"
+  },
+  "q113": {
+    "groups": [
+      {
+        "label": "Distribution",
+        "phrases": [
+          "skew",
+          "outliers",
+          "distribution"
+        ]
+      },
+      {
+        "label": "Mean and median",
+        "phrases": [
+          "mean",
+          "median",
+          "robust"
+        ]
+      },
+      {
+        "label": "Validate imputation",
+        "phrases": [
+          "validation",
+          "missingness",
+          "train only",
+          "imputation strategy"
+        ]
+      }
+    ],
+    "question_hash": "89209b40cc9fc5effc044068fc0e22740c5a98aaf5723eca3a51cb586de99c11"
+  },
+  "q114": {
+    "groups": [
+      {
+        "label": "Sampling bias",
+        "phrases": [
+          "representative",
+          "sampling bias",
+          "selection bias"
+        ]
+      },
+      {
+        "label": "Missingness and uncertainty",
+        "phrases": [
+          "missingness",
+          "confidence interval",
+          "measurement uncertainty"
+        ]
+      },
+      {
+        "label": "Sensitivity analysis",
+        "phrases": [
+          "bootstrap",
+          "sensitivity analysis",
+          "robustness"
+        ]
+      }
+    ],
+    "question_hash": "1090be12dd4f069c5eaf4129615d7be058705e6cf8d5a89212e6bb096620cc48"
+  },
+  "q115": {
+    "groups": [
+      {
+        "label": "Commit local snapshot",
+        "phrases": [
+          "local repository",
+          "snapshot",
+          "commit records",
+          "local commit"
+        ]
+      },
+      {
+        "label": "Push remote",
+        "phrases": [
+          "remote repository",
+          "push uploads",
+          "send commits"
+        ]
+      },
+      {
+        "label": "Workflow",
+        "phrases": [
+          "branch",
+          "origin",
+          "git history"
+        ]
+      }
+    ],
+    "question_hash": "1048640adc50414ddcb828748f598370a4056d1fa24e32a55ae4f3f4dfc01288"
+  },
+  "q116": {
+    "groups": [
+      {
+        "label": "Temporary test files",
+        "phrases": [
+          "temporary file",
+          "tempfile",
+          "fixture"
+        ]
+      },
+      {
+        "label": "Success cases",
+        "phrases": [
+          "expected content",
+          "correct file",
+          "assert"
+        ]
+      },
+      {
+        "label": "Failure cases",
+        "phrases": [
+          "missing file",
+          "permission",
+          "invalid encoding",
+          "empty file"
+        ]
+      }
+    ],
+    "question_hash": "77ad6b4b2af9202a3062f0d9c43678c7d9c65c50ec72294260163079a1b07026"
+  },
+  "q117": {
+    "groups": [
+      {
+        "label": "Behavior baseline",
+        "phrases": [
+          "regression test",
+          "baseline",
+          "contract tests"
+        ]
+      },
+      {
+        "label": "Incremental rollout",
+        "phrases": [
+          "canary",
+          "feature flag",
+          "staged rollout"
+        ]
+      },
+      {
+        "label": "Monitor and rollback",
+        "phrases": [
+          "metrics",
+          "monitor",
+          "rollback"
+        ]
+      }
+    ],
+    "question_hash": "45f79c4c1887830e0f5e1bd6d51057e8fa610297ef967577bb9f299beb891b1f"
+  },
+  "q118": {
+    "groups": [
+      {
+        "label": "HTTP plaintext",
+        "phrases": [
+          "http unencrypted",
+          "unencrypted",
+          "plain text"
+        ]
+      },
+      {
+        "label": "HTTPS encryption",
+        "phrases": [
+          "tls",
+          "ssl",
+          "encryption"
+        ]
+      },
+      {
+        "label": "Authentication and integrity",
+        "phrases": [
+          "certificate",
+          "authentication",
+          "integrity"
+        ]
+      }
+    ],
+    "question_hash": "38dacc819efe264525becdff8c9c552ffc1cfa9acbe363a3eade96523bb2beec"
+  },
+  "q119": {
+    "groups": [
+      {
+        "label": "DNS diagnosis",
+        "phrases": [
+          "dns",
+          "nslookup",
+          "name resolution"
+        ]
+      },
+      {
+        "label": "Connectivity",
+        "phrases": [
+          "ping",
+          "connection",
+          "timeout",
+          "network"
+        ]
+      },
+      {
+        "label": "Application evidence",
+        "phrases": [
+          "http status",
+          "logs",
+          "curl",
+          "server response"
+        ]
+      }
+    ],
+    "question_hash": "89aa586d525fdee83907a443a3c6021a1b45c7f54be0ddc3d521790c90abcb1c"
+  },
+  "q120": {
+    "groups": [
+      {
+        "label": "Backoff",
+        "phrases": [
+          "exponential backoff",
+          "jitter",
+          "backoff"
+        ]
+      },
+      {
+        "label": "Limits and timeout",
+        "phrases": [
+          "retry limit",
+          "timeout",
+          "max retries"
+        ]
+      },
+      {
+        "label": "Avoid overload",
+        "phrases": [
+          "circuit breaker",
+          "rate limit",
+          "retry after",
+          "idempotency"
+        ]
+      }
+    ],
+    "question_hash": "fb13228245024c94af38891b8895d5439c075883d4d75608313f9b4d01dbbd06"
+  }
+}
