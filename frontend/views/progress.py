@@ -25,8 +25,19 @@ def render():
                 go_to(destinations[done])
         else:
             st.success("Your preparation is complete.")
+            if st.button("Start or resume mock interview", type="primary", key="progress-interview"):
+                go_to("interview")
             if st.button("Review interview preferences", key="progress-setup"):
                 go_to("setup")
     with st.container(key="results-empty"):
         st.subheader("Interview performance")
-        st.write("No scored interviews yet. This section will show genuine score cards and feedback when the evaluation backend is ready.")
+        interview = st.session_state.interview_session
+        if interview is None:
+            st.write("No practice session yet. Start a mock interview after configuring your preferences.")
+        else:
+            st.write("Interview completed." if interview.completed else "Interview in progress.")
+            st.caption(f"{interview.answered_count} answered · {interview.skipped_count} skipped · {len(interview.questions)} total")
+            st.progress(interview.progress)
+            if st.button("Review session" if interview.completed else "Resume interview", key="progress-current-interview"):
+                go_to("interview")
+        st.caption("AI scores and feedback will be added after the evaluation backend is implemented.")

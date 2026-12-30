@@ -121,3 +121,20 @@ button:focus-visible, input:focus-visible, textarea:focus-visible { outline: 3px
   *, *::before, *::after { transition: none !important; animation: none !important; }
   [class*="st-key-feature-"]:hover { transform: none; }
 }
+
+/* Phase 3 — focused practice, no fake score cards */
+.st-key-hero { padding: clamp(1.2rem, 2.6vw, 2.55rem); }
+.hero-title { font-size: clamp(2.05rem, 3.65vw, 3.45rem) !important; }
+.st-key-interview-lobby, .st-key-interview-context, .st-key-interview-progress,
+.st-key-question-card, .st-key-interview-summary {
+  background: rgba(255,255,255,.90);
+  border: 1px solid var(--border);
+  border-radius: 24px;
+  padding: clamp(1rem, 2vw, 1.75rem);
+  box-shadow: var(--shadow);
+}
+.st-key-interview-progress { background: linear-gradient(120deg,#f3eefc,#fffaf3); }
+.st-key-question-card { margin-top: .5rem; }
+.st-key-question-card h2, .st-key-question-card h3 { line-height: 1.45; }
+.st-key-question-card textarea { min-height: 190px; }
+.st-key-interview-summary { background: #f7f2fc; }

@@ -1,2 +1,3 @@
 PyMuPDF==2.3
 -r requirements-frontend.txt
+-r requirements-phase3.txt

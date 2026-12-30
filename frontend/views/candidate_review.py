@@ -47,6 +47,8 @@ def render():
             },
             key=f"projects-{version}",
         )
+        if st.session_state.interview_session is not None:
+            st.caption("Confirming an edited profile will reset your current practice session.")
         confirmed = st.checkbox("I have reviewed the details and confirm that they are accurate.",
                                value=False)
         submit = st.form_submit_button("Confirm profile and continue", type="primary")

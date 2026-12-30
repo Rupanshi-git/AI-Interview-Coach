@@ -1,0 +1,1607 @@
+[
+  {
+    "id": "q001",
+    "text": "How would you explain an algorithm to someone learning programming for the first time?",
+    "category": "Technical",
+    "difficulty": "Easy",
+    "topic": "Engineering fundamentals",
+    "skills": [],
+    "roles": [],
+    "source": "bank"
+  },
+  {
+    "id": "q002",
+    "text": "What information would you collect before attempting to fix a software bug?",
+    "category": "Technical",
+    "difficulty": "Easy",
+    "topic": "Engineering fundamentals",
+    "skills": [],
+    "roles": [],
+    "source": "bank"
+  },
+  {
+    "id": "q003",
+    "text": "What is the difference between an input, a process and an output?",
+    "category": "Technical",
+    "difficulty": "Easy",
+    "topic": "Engineering fundamentals",
+    "skills": [],
+    "roles": [],
+    "source": "bank"
+  },
+  {
+    "id": "q004",
+    "text": "How do you decide whether a solution is correct?",
+    "category": "Technical",
+    "difficulty": "Easy",
+    "topic": "Engineering fundamentals",
+    "skills": [],
+    "roles": [],
+    "source": "bank"
+  },
+  {
+    "id": "q005",
+    "text": "Why is it useful to split a large program into smaller functions?",
+    "category": "Technical",
+    "difficulty": "Easy",
+    "topic": "Engineering fundamentals",
+    "skills": [],
+    "roles": [],
+    "source": "bank"
+  },
+  {
+    "id": "q006",
+    "text": "What is version control, and how does it help developers work together?",
+    "category": "Technical",
+    "difficulty": "Easy",
+    "topic": "Engineering fundamentals",
+    "skills": [],
+    "roles": [],
+    "source": "bank"
+  },
+  {
+    "id": "q007",
+    "text": "How would you test a function that accepts a list of numbers?",
+    "category": "Technical",
+    "difficulty": "Easy",
+    "topic": "Engineering fundamentals",
+    "skills": [],
+    "roles": [],
+    "source": "bank"
+  },
+  {
+    "id": "q008",
+    "text": "What is the distinction between a syntax error and a logical error?",
+    "category": "Technical",
+    "difficulty": "Easy",
+    "topic": "Engineering fundamentals",
+    "skills": [],
+    "roles": [],
+    "source": "bank"
+  },
+  {
+    "id": "q009",
+    "text": "A feature passes its usual tests but fails on an empty input. How would you investigate and prevent this?",
+    "category": "Technical",
+    "difficulty": "Medium",
+    "topic": "Engineering fundamentals",
+    "skills": [],
+    "roles": [],
+    "source": "bank"
+  },
+  {
+    "id": "q010",
+    "text": "Describe how you would design a function so that its input validation and core logic remain separate.",
+    "category": "Technical",
+    "difficulty": "Medium",
+    "topic": "Engineering fundamentals",
+    "skills": [],
+    "roles": [],
+    "source": "bank"
+  },
+  {
+    "id": "q011",
+    "text": "How would you compare two possible implementations when they have different runtime and memory costs?",
+    "category": "Technical",
+    "difficulty": "Medium",
+    "topic": "Engineering fundamentals",
+    "skills": [],
+    "roles": [],
+    "source": "bank"
+  },
+  {
+    "id": "q012",
+    "text": "What are the trade-offs between logging detailed debugging information and protecting user privacy?",
+    "category": "Technical",
+    "difficulty": "Medium",
+    "topic": "Engineering fundamentals",
+    "skills": [],
+    "roles": [],
+    "source": "bank"
+  },
+  {
+    "id": "q013",
+    "text": "How would you structure tests for a component that depends on an external service?",
+    "category": "Technical",
+    "difficulty": "Medium",
+    "topic": "Engineering fundamentals",
+    "skills": [],
+    "roles": [],
+    "source": "bank"
+  },
+  {
+    "id": "q014",
+    "text": "A pull request changes a shared module. What checks would you perform before merging it?",
+    "category": "Technical",
+    "difficulty": "Medium",
+    "topic": "Engineering fundamentals",
+    "skills": [],
+    "roles": [],
+    "source": "bank"
+  },
+  {
+    "id": "q015",
+    "text": "How would you handle a failure that occurs intermittently and cannot be reproduced every time?",
+    "category": "Technical",
+    "difficulty": "Medium",
+    "topic": "Engineering fundamentals",
+    "skills": [],
+    "roles": [],
+    "source": "bank"
+  },
+  {
+    "id": "q016",
+    "text": "Describe how you would improve the maintainability of a codebase with duplicated logic.",
+    "category": "Technical",
+    "difficulty": "Medium",
+    "topic": "Engineering fundamentals",
+    "skills": [],
+    "roles": [],
+    "source": "bank"
+  },
+  {
+    "id": "q017",
+    "text": "A system is correct on individual requests but fails under concurrent usage. How would you isolate the cause?",
+    "category": "Technical",
+    "difficulty": "Hard",
+    "topic": "Engineering fundamentals",
+    "skills": [],
+    "roles": [],
+    "source": "bank"
+  },
+  {
+    "id": "q018",
+    "text": "How would you design a service so a downstream dependency failure does not corrupt its local state?",
+    "category": "Technical",
+    "difficulty": "Hard",
+    "topic": "Engineering fundamentals",
+    "skills": [],
+    "roles": [],
+    "source": "bank"
+  },
+  {
+    "id": "q019",
+    "text": "A system's latency increased after a release. Describe a systematic investigation that separates correlation from causation.",
+    "category": "Technical",
+    "difficulty": "Hard",
+    "topic": "Engineering fundamentals",
+    "skills": [],
+    "roles": [],
+    "source": "bank"
+  },
+  {
+    "id": "q020",
+    "text": "How would you compare two system designs when neither can be fully benchmarked before deployment?",
+    "category": "Technical",
+    "difficulty": "Hard",
+    "topic": "Engineering fundamentals",
+    "skills": [],
+    "roles": [],
+    "source": "bank"
+  },
+  {
+    "id": "q021",
+    "text": "Describe a strategy to migrate a data format while supporting old and new consumers during rollout.",
+    "category": "Technical",
+    "difficulty": "Hard",
+    "topic": "Engineering fundamentals",
+    "skills": [],
+    "roles": [],
+    "source": "bank"
+  },
+  {
+    "id": "q022",
+    "text": "How would you design a test plan for a stateful system that must recover safely after unexpected interruption?",
+    "category": "Technical",
+    "difficulty": "Hard",
+    "topic": "Engineering fundamentals",
+    "skills": [],
+    "roles": [],
+    "source": "bank"
+  },
+  {
+    "id": "q023",
+    "text": "Explain how you would establish meaningful reliability targets and measure whether the system meets them.",
+    "category": "Technical",
+    "difficulty": "Hard",
+    "topic": "Engineering fundamentals",
+    "skills": [],
+    "roles": [],
+    "source": "bank"
+  },
+  {
+    "id": "q024",
+    "text": "How would you trade off strict validation, backward compatibility and developer usability in an API?",
+    "category": "Technical",
+    "difficulty": "Hard",
+    "topic": "Engineering fundamentals",
+    "skills": [],
+    "roles": [],
+    "source": "bank"
+  },
+  {
+    "id": "q025",
+    "text": "Why are you interested in this role?",
+    "category": "HR",
+    "difficulty": "Easy",
+    "topic": "Career readiness",
+    "skills": [],
+    "roles": [],
+    "source": "bank"
+  },
+  {
+    "id": "q026",
+    "text": "Tell me about yourself with a focus on your relevant skills.",
+    "category": "HR",
+    "difficulty": "Easy",
+    "topic": "Career readiness",
+    "skills": [],
+    "roles": [],
+    "source": "bank"
+  },
+  {
+    "id": "q027",
+    "text": "What kind of work environment helps you do your best work?",
+    "category": "HR",
+    "difficulty": "Easy",
+    "topic": "Career readiness",
+    "skills": [],
+    "roles": [],
+    "source": "bank"
+  },
+  {
+    "id": "q028",
+    "text": "What is one strength you would bring to a team?",
+    "category": "HR",
+    "difficulty": "Easy",
+    "topic": "Career readiness",
+    "skills": [],
+    "roles": [],
+    "source": "bank"
+  },
+  {
+    "id": "q029",
+    "text": "What skill are you currently working to improve?",
+    "category": "HR",
+    "difficulty": "Easy",
+    "topic": "Career readiness",
+    "skills": [],
+    "roles": [],
+    "source": "bank"
+  },
+  {
+    "id": "q030",
+    "text": "What does a successful first month in this role look like to you?",
+    "category": "HR",
+    "difficulty": "Easy",
+    "topic": "Career readiness",
+    "skills": [],
+    "roles": [],
+    "source": "bank"
+  },
+  {
+    "id": "q031",
+    "text": "How do you prefer to receive feedback on your work?",
+    "category": "HR",
+    "difficulty": "Easy",
+    "topic": "Career readiness",
+    "skills": [],
+    "roles": [],
+    "source": "bank"
+  },
+  {
+    "id": "q032",
+    "text": "Which part of the role excites you most, and why?",
+    "category": "HR",
+    "difficulty": "Easy",
+    "topic": "Career readiness",
+    "skills": [],
+    "roles": [],
+    "source": "bank"
+  },
+  {
+    "id": "q033",
+    "text": "How would you explain your career goals and how this role fits them?",
+    "category": "HR",
+    "difficulty": "Medium",
+    "topic": "Career readiness",
+    "skills": [],
+    "roles": [],
+    "source": "bank"
+  },
+  {
+    "id": "q034",
+    "text": "How do you prioritize learning a new skill when several deadlines are approaching?",
+    "category": "HR",
+    "difficulty": "Medium",
+    "topic": "Career readiness",
+    "skills": [],
+    "roles": [],
+    "source": "bank"
+  },
+  {
+    "id": "q035",
+    "text": "What would you do if the responsibilities of the role differed from your expectations?",
+    "category": "HR",
+    "difficulty": "Medium",
+    "topic": "Career readiness",
+    "skills": [],
+    "roles": [],
+    "source": "bank"
+  },
+  {
+    "id": "q036",
+    "text": "How do you evaluate whether an opportunity is a good match for your strengths and values?",
+    "category": "HR",
+    "difficulty": "Medium",
+    "topic": "Career readiness",
+    "skills": [],
+    "roles": [],
+    "source": "bank"
+  },
+  {
+    "id": "q037",
+    "text": "Describe how you would communicate a skill gap honestly during an interview.",
+    "category": "HR",
+    "difficulty": "Medium",
+    "topic": "Career readiness",
+    "skills": [],
+    "roles": [],
+    "source": "bank"
+  },
+  {
+    "id": "q038",
+    "text": "How would you respond to a manager who gives you constructive but unexpected feedback?",
+    "category": "HR",
+    "difficulty": "Medium",
+    "topic": "Career readiness",
+    "skills": [],
+    "roles": [],
+    "source": "bank"
+  },
+  {
+    "id": "q039",
+    "text": "How would you approach onboarding when the team uses tools you have not encountered before?",
+    "category": "HR",
+    "difficulty": "Medium",
+    "topic": "Career readiness",
+    "skills": [],
+    "roles": [],
+    "source": "bank"
+  },
+  {
+    "id": "q040",
+    "text": "What would you ask a hiring manager to understand the team's expectations?",
+    "category": "HR",
+    "difficulty": "Medium",
+    "topic": "Career readiness",
+    "skills": [],
+    "roles": [],
+    "source": "bank"
+  },
+  {
+    "id": "q041",
+    "text": "How would you handle a situation in which your development goals conflict with immediate team priorities?",
+    "category": "HR",
+    "difficulty": "Hard",
+    "topic": "Career readiness",
+    "skills": [],
+    "roles": [],
+    "source": "bank"
+  },
+  {
+    "id": "q042",
+    "text": "What criteria would you use to decide whether to challenge a major decision made by a manager?",
+    "category": "HR",
+    "difficulty": "Hard",
+    "topic": "Career readiness",
+    "skills": [],
+    "roles": [],
+    "source": "bank"
+  },
+  {
+    "id": "q043",
+    "text": "How would you balance a demanding delivery commitment with uncertainty about the required work?",
+    "category": "HR",
+    "difficulty": "Hard",
+    "topic": "Career readiness",
+    "skills": [],
+    "roles": [],
+    "source": "bank"
+  },
+  {
+    "id": "q044",
+    "text": "How would you negotiate a realistic scope when several stakeholders have conflicting expectations?",
+    "category": "HR",
+    "difficulty": "Hard",
+    "topic": "Career readiness",
+    "skills": [],
+    "roles": [],
+    "source": "bank"
+  },
+  {
+    "id": "q045",
+    "text": "Describe how you would respond to a role change that requires a significant shift in expertise.",
+    "category": "HR",
+    "difficulty": "Hard",
+    "topic": "Career readiness",
+    "skills": [],
+    "roles": [],
+    "source": "bank"
+  },
+  {
+    "id": "q046",
+    "text": "How would you communicate difficult trade-offs that affect both your team and a customer?",
+    "category": "HR",
+    "difficulty": "Hard",
+    "topic": "Career readiness",
+    "skills": [],
+    "roles": [],
+    "source": "bank"
+  },
+  {
+    "id": "q047",
+    "text": "What would you do if you received conflicting feedback from two leaders?",
+    "category": "HR",
+    "difficulty": "Hard",
+    "topic": "Career readiness",
+    "skills": [],
+    "roles": [],
+    "source": "bank"
+  },
+  {
+    "id": "q048",
+    "text": "How would you demonstrate accountability for a decision that did not deliver the intended outcome?",
+    "category": "HR",
+    "difficulty": "Hard",
+    "topic": "Career readiness",
+    "skills": [],
+    "roles": [],
+    "source": "bank"
+  },
+  {
+    "id": "q049",
+    "text": "Tell me about a time you learned a new concept and applied it.",
+    "category": "Behavioral",
+    "difficulty": "Easy",
+    "topic": "Collaboration and ownership",
+    "skills": [],
+    "roles": [],
+    "source": "bank"
+  },
+  {
+    "id": "q050",
+    "text": "Describe a time you worked with someone whose approach differed from yours.",
+    "category": "Behavioral",
+    "difficulty": "Easy",
+    "topic": "Collaboration and ownership",
+    "skills": [],
+    "roles": [],
+    "source": "bank"
+  },
+  {
+    "id": "q051",
+    "text": "Tell me about a small mistake you made and how you corrected it.",
+    "category": "Behavioral",
+    "difficulty": "Easy",
+    "topic": "Collaboration and ownership",
+    "skills": [],
+    "roles": [],
+    "source": "bank"
+  },
+  {
+    "id": "q052",
+    "text": "Describe a task you completed while managing another responsibility.",
+    "category": "Behavioral",
+    "difficulty": "Easy",
+    "topic": "Collaboration and ownership",
+    "skills": [],
+    "roles": [],
+    "source": "bank"
+  },
+  {
+    "id": "q053",
+    "text": "Give an example of helping a teammate understand a difficult topic.",
+    "category": "Behavioral",
+    "difficulty": "Easy",
+    "topic": "Collaboration and ownership",
+    "skills": [],
+    "roles": [],
+    "source": "bank"
+  },
+  {
+    "id": "q054",
+    "text": "Tell me about a time you asked for help instead of struggling alone.",
+    "category": "Behavioral",
+    "difficulty": "Easy",
+    "topic": "Collaboration and ownership",
+    "skills": [],
+    "roles": [],
+    "source": "bank"
+  },
+  {
+    "id": "q055",
+    "text": "Describe a time you received feedback and acted on it.",
+    "category": "Behavioral",
+    "difficulty": "Easy",
+    "topic": "Collaboration and ownership",
+    "skills": [],
+    "roles": [],
+    "source": "bank"
+  },
+  {
+    "id": "q056",
+    "text": "Tell me about a goal you set and how you worked toward it.",
+    "category": "Behavioral",
+    "difficulty": "Easy",
+    "topic": "Collaboration and ownership",
+    "skills": [],
+    "roles": [],
+    "source": "bank"
+  },
+  {
+    "id": "q057",
+    "text": "Describe a time a project did not go as planned. What did you change and what was the outcome?",
+    "category": "Behavioral",
+    "difficulty": "Medium",
+    "topic": "Collaboration and ownership",
+    "skills": [],
+    "roles": [],
+    "source": "bank"
+  },
+  {
+    "id": "q058",
+    "text": "Tell me about a time you disagreed with a teammate and resolved the disagreement constructively.",
+    "category": "Behavioral",
+    "difficulty": "Medium",
+    "topic": "Collaboration and ownership",
+    "skills": [],
+    "roles": [],
+    "source": "bank"
+  },
+  {
+    "id": "q059",
+    "text": "Describe how you handled a deadline when the original estimate turned out to be unrealistic.",
+    "category": "Behavioral",
+    "difficulty": "Medium",
+    "topic": "Collaboration and ownership",
+    "skills": [],
+    "roles": [],
+    "source": "bank"
+  },
+  {
+    "id": "q060",
+    "text": "Tell me about a time you used evidence to challenge an initial assumption.",
+    "category": "Behavioral",
+    "difficulty": "Medium",
+    "topic": "Collaboration and ownership",
+    "skills": [],
+    "roles": [],
+    "source": "bank"
+  },
+  {
+    "id": "q061",
+    "text": "Give an example of taking ownership of a task outside your assigned responsibilities.",
+    "category": "Behavioral",
+    "difficulty": "Medium",
+    "topic": "Collaboration and ownership",
+    "skills": [],
+    "roles": [],
+    "source": "bank"
+  },
+  {
+    "id": "q062",
+    "text": "Describe a time you explained technical information to someone with a different background.",
+    "category": "Behavioral",
+    "difficulty": "Medium",
+    "topic": "Collaboration and ownership",
+    "skills": [],
+    "roles": [],
+    "source": "bank"
+  },
+  {
+    "id": "q063",
+    "text": "Tell me about a situation where you needed to learn something quickly to finish a task.",
+    "category": "Behavioral",
+    "difficulty": "Medium",
+    "topic": "Collaboration and ownership",
+    "skills": [],
+    "roles": [],
+    "source": "bank"
+  },
+  {
+    "id": "q064",
+    "text": "Describe how you responded when feedback revealed a weakness in your work.",
+    "category": "Behavioral",
+    "difficulty": "Medium",
+    "topic": "Collaboration and ownership",
+    "skills": [],
+    "roles": [],
+    "source": "bank"
+  },
+  {
+    "id": "q065",
+    "text": "Tell me about a situation where you had to choose between competing priorities with incomplete information.",
+    "category": "Behavioral",
+    "difficulty": "Hard",
+    "topic": "Collaboration and ownership",
+    "skills": [],
+    "roles": [],
+    "source": "bank"
+  },
+  {
+    "id": "q066",
+    "text": "Describe a time when a decision you supported had unintended consequences. How did you respond?",
+    "category": "Behavioral",
+    "difficulty": "Hard",
+    "topic": "Collaboration and ownership",
+    "skills": [],
+    "roles": [],
+    "source": "bank"
+  },
+  {
+    "id": "q067",
+    "text": "Tell me about a time you influenced a group without having formal authority.",
+    "category": "Behavioral",
+    "difficulty": "Hard",
+    "topic": "Collaboration and ownership",
+    "skills": [],
+    "roles": [],
+    "source": "bank"
+  },
+  {
+    "id": "q068",
+    "text": "Describe a difficult conflict in which you needed to maintain trust while advocating for a different solution.",
+    "category": "Behavioral",
+    "difficulty": "Hard",
+    "topic": "Collaboration and ownership",
+    "skills": [],
+    "roles": [],
+    "source": "bank"
+  },
+  {
+    "id": "q069",
+    "text": "Tell me about a situation where you changed your approach after evidence contradicted your original plan.",
+    "category": "Behavioral",
+    "difficulty": "Hard",
+    "topic": "Collaboration and ownership",
+    "skills": [],
+    "roles": [],
+    "source": "bank"
+  },
+  {
+    "id": "q070",
+    "text": "Describe a project setback in which you had to communicate uncertainty and coordinate a recovery.",
+    "category": "Behavioral",
+    "difficulty": "Hard",
+    "topic": "Collaboration and ownership",
+    "skills": [],
+    "roles": [],
+    "source": "bank"
+  },
+  {
+    "id": "q071",
+    "text": "Tell me about a time you balanced personal accountability with shared responsibility for a team failure.",
+    "category": "Behavioral",
+    "difficulty": "Hard",
+    "topic": "Collaboration and ownership",
+    "skills": [],
+    "roles": [],
+    "source": "bank"
+  },
+  {
+    "id": "q072",
+    "text": "Describe a situation in which you identified a significant risk and persuaded others to address it.",
+    "category": "Behavioral",
+    "difficulty": "Hard",
+    "topic": "Collaboration and ownership",
+    "skills": [],
+    "roles": [],
+    "source": "bank"
+  },
+  {
+    "id": "q073",
+    "text": "What is the difference between a Python list and a tuple?",
+    "category": "Technical",
+    "difficulty": "Easy",
+    "topic": "Python",
+    "skills": [
+      "Python"
+    ],
+    "roles": [
+      "software",
+      "backend",
+      "ai",
+      "data"
+    ],
+    "source": "bank"
+  },
+  {
+    "id": "q074",
+    "text": "How do mutable default arguments cause unexpected behavior, and how can you prevent it?",
+    "category": "Technical",
+    "difficulty": "Medium",
+    "topic": "Python",
+    "skills": [
+      "Python"
+    ],
+    "roles": [
+      "software",
+      "backend",
+      "ai",
+      "data"
+    ],
+    "source": "bank"
+  },
+  {
+    "id": "q075",
+    "text": "How would you debug and redesign a Python service that retains memory across repeated requests?",
+    "category": "Technical",
+    "difficulty": "Hard",
+    "topic": "Python",
+    "skills": [
+      "Python"
+    ],
+    "roles": [
+      "software",
+      "backend",
+      "ai",
+      "data"
+    ],
+    "source": "bank"
+  },
+  {
+    "id": "q076",
+    "text": "What is the difference between supervised and unsupervised learning?",
+    "category": "Technical",
+    "difficulty": "Easy",
+    "topic": "Machine learning",
+    "skills": [
+      "Machine Learning",
+      "scikit-learn",
+      "Artificial Intelligence"
+    ],
+    "roles": [
+      "ai",
+      "data"
+    ],
+    "source": "bank"
+  },
+  {
+    "id": "q077",
+    "text": "How would you detect data leakage and prevent it when splitting a dataset?",
+    "category": "Technical",
+    "difficulty": "Medium",
+    "topic": "Machine learning",
+    "skills": [
+      "Machine Learning",
+      "scikit-learn",
+      "Artificial Intelligence"
+    ],
+    "roles": [
+      "ai",
+      "data"
+    ],
+    "source": "bank"
+  },
+  {
+    "id": "q078",
+    "text": "How would you evaluate a model under distribution shift when labels are delayed and classes are imbalanced?",
+    "category": "Technical",
+    "difficulty": "Hard",
+    "topic": "Machine learning",
+    "skills": [
+      "Machine Learning",
+      "scikit-learn",
+      "Artificial Intelligence"
+    ],
+    "roles": [
+      "ai",
+      "data"
+    ],
+    "source": "bank"
+  },
+  {
+    "id": "q079",
+    "text": "Why do we divide a dataset into training and test sets?",
+    "category": "Technical",
+    "difficulty": "Easy",
+    "topic": "Machine learning",
+    "skills": [
+      "Machine Learning",
+      "Feature Engineering",
+      "scikit-learn"
+    ],
+    "roles": [
+      "ai",
+      "data"
+    ],
+    "source": "bank"
+  },
+  {
+    "id": "q080",
+    "text": "What trade-offs would guide your choice between a linear model and a tree-based ensemble?",
+    "category": "Technical",
+    "difficulty": "Medium",
+    "topic": "Machine learning",
+    "skills": [
+      "Machine Learning",
+      "Feature Engineering",
+      "scikit-learn"
+    ],
+    "roles": [
+      "ai",
+      "data"
+    ],
+    "source": "bank"
+  },
+  {
+    "id": "q081",
+    "text": "How would you diagnose whether high validation performance is caused by leakage, a biased split or genuine generalization?",
+    "category": "Technical",
+    "difficulty": "Hard",
+    "topic": "Machine learning",
+    "skills": [
+      "Machine Learning",
+      "Feature Engineering",
+      "scikit-learn"
+    ],
+    "roles": [
+      "ai",
+      "data"
+    ],
+    "source": "bank"
+  },
+  {
+    "id": "q082",
+    "text": "What is the purpose of an activation function in a neural network?",
+    "category": "Technical",
+    "difficulty": "Easy",
+    "topic": "Deep learning",
+    "skills": [
+      "Deep Learning",
+      "TensorFlow",
+      "PyTorch",
+      "Neural Networks"
+    ],
+    "roles": [
+      "ai"
+    ],
+    "source": "bank"
+  },
+  {
+    "id": "q083",
+    "text": "How would you distinguish overfitting from underfitting using training and validation curves?",
+    "category": "Technical",
+    "difficulty": "Medium",
+    "topic": "Deep learning",
+    "skills": [
+      "Deep Learning",
+      "TensorFlow",
+      "PyTorch",
+      "Neural Networks"
+    ],
+    "roles": [
+      "ai"
+    ],
+    "source": "bank"
+  },
+  {
+    "id": "q084",
+    "text": "How would you investigate unstable training gradients and distinguish optimization problems from data problems?",
+    "category": "Technical",
+    "difficulty": "Hard",
+    "topic": "Deep learning",
+    "skills": [
+      "Deep Learning",
+      "TensorFlow",
+      "PyTorch",
+      "Neural Networks"
+    ],
+    "roles": [
+      "ai"
+    ],
+    "source": "bank"
+  },
+  {
+    "id": "q085",
+    "text": "What is tokenization, and why is it important for a language model?",
+    "category": "Technical",
+    "difficulty": "Easy",
+    "topic": "Natural language processing",
+    "skills": [
+      "NLP",
+      "Natural Language Processing",
+      "Transformers",
+      "Hugging Face",
+      "Fine-tuning",
+      "QLoRA"
+    ],
+    "roles": [
+      "ai"
+    ],
+    "source": "bank"
+  },
+  {
+    "id": "q086",
+    "text": "When would you use fine-tuning instead of prompting an existing language model?",
+    "category": "Technical",
+    "difficulty": "Medium",
+    "topic": "Natural language processing",
+    "skills": [
+      "NLP",
+      "Natural Language Processing",
+      "Transformers",
+      "Hugging Face",
+      "Fine-tuning",
+      "QLoRA"
+    ],
+    "roles": [
+      "ai"
+    ],
+    "source": "bank"
+  },
+  {
+    "id": "q087",
+    "text": "Design a validation strategy for a fine-tuned multilingual model that addresses domain shift and class imbalance.",
+    "category": "Technical",
+    "difficulty": "Hard",
+    "topic": "Natural language processing",
+    "skills": [
+      "NLP",
+      "Natural Language Processing",
+      "Transformers",
+      "Hugging Face",
+      "Fine-tuning",
+      "QLoRA"
+    ],
+    "roles": [
+      "ai"
+    ],
+    "source": "bank"
+  },
+  {
+    "id": "q088",
+    "text": "What information does a convolution filter extract from an image?",
+    "category": "Technical",
+    "difficulty": "Easy",
+    "topic": "Computer vision",
+    "skills": [
+      "Computer Vision",
+      "OpenCV",
+      "MediaPipe",
+      "CNN"
+    ],
+    "roles": [
+      "ai"
+    ],
+    "source": "bank"
+  },
+  {
+    "id": "q089",
+    "text": "What techniques would you use to make a gesture recognition system robust to different lighting and camera angles?",
+    "category": "Technical",
+    "difficulty": "Medium",
+    "topic": "Computer vision",
+    "skills": [
+      "Computer Vision",
+      "OpenCV",
+      "MediaPipe",
+      "CNN"
+    ],
+    "roles": [
+      "ai"
+    ],
+    "source": "bank"
+  },
+  {
+    "id": "q090",
+    "text": "How would you evaluate a real-time vision model when frame-level accuracy and end-to-end latency conflict?",
+    "category": "Technical",
+    "difficulty": "Hard",
+    "topic": "Computer vision",
+    "skills": [
+      "Computer Vision",
+      "OpenCV",
+      "MediaPipe",
+      "CNN"
+    ],
+    "roles": [
+      "ai"
+    ],
+    "source": "bank"
+  },
+  {
+    "id": "q091",
+    "text": "What is the difference between a primary key and a foreign key?",
+    "category": "Technical",
+    "difficulty": "Easy",
+    "topic": "SQL and databases",
+    "skills": [
+      "SQL",
+      "PostgreSQL",
+      "MySQL",
+      "DBMS",
+      "Database Management Systems"
+    ],
+    "roles": [
+      "data",
+      "backend",
+      "software"
+    ],
+    "source": "bank"
+  },
+  {
+    "id": "q092",
+    "text": "How would you select an index for a table with frequent filtered queries and writes?",
+    "category": "Technical",
+    "difficulty": "Medium",
+    "topic": "SQL and databases",
+    "skills": [
+      "SQL",
+      "PostgreSQL",
+      "MySQL",
+      "DBMS",
+      "Database Management Systems"
+    ],
+    "roles": [
+      "data",
+      "backend",
+      "software"
+    ],
+    "source": "bank"
+  },
+  {
+    "id": "q093",
+    "text": "Explain how you would investigate a slow transactional query under concurrent workload without sacrificing correctness.",
+    "category": "Technical",
+    "difficulty": "Hard",
+    "topic": "SQL and databases",
+    "skills": [
+      "SQL",
+      "PostgreSQL",
+      "MySQL",
+      "DBMS",
+      "Database Management Systems"
+    ],
+    "roles": [
+      "data",
+      "backend",
+      "software"
+    ],
+    "source": "bank"
+  },
+  {
+    "id": "q094",
+    "text": "What does a JOIN do in a relational database?",
+    "category": "Technical",
+    "difficulty": "Easy",
+    "topic": "SQL and databases",
+    "skills": [
+      "SQL",
+      "Database Management Systems",
+      "PostgreSQL"
+    ],
+    "roles": [
+      "data",
+      "backend"
+    ],
+    "source": "bank"
+  },
+  {
+    "id": "q095",
+    "text": "Explain the purpose of transactions and how rollback protects data consistency.",
+    "category": "Technical",
+    "difficulty": "Medium",
+    "topic": "SQL and databases",
+    "skills": [
+      "SQL",
+      "Database Management Systems",
+      "PostgreSQL"
+    ],
+    "roles": [
+      "data",
+      "backend"
+    ],
+    "source": "bank"
+  },
+  {
+    "id": "q096",
+    "text": "How would you choose a transaction isolation level for a high-concurrency booking system, and what anomalies would you test for?",
+    "category": "Technical",
+    "difficulty": "Hard",
+    "topic": "SQL and databases",
+    "skills": [
+      "SQL",
+      "Database Management Systems",
+      "PostgreSQL"
+    ],
+    "roles": [
+      "data",
+      "backend"
+    ],
+    "source": "bank"
+  },
+  {
+    "id": "q097",
+    "text": "How does a stack differ from a queue?",
+    "category": "Technical",
+    "difficulty": "Easy",
+    "topic": "Algorithms",
+    "skills": [
+      "Data Structures and Algorithms",
+      "DSA",
+      "Algorithms",
+      "C++",
+      "Java"
+    ],
+    "roles": [
+      "software",
+      "backend",
+      "ai"
+    ],
+    "source": "bank"
+  },
+  {
+    "id": "q098",
+    "text": "How would you choose between a hash map and a balanced search tree for lookup-heavy operations?",
+    "category": "Technical",
+    "difficulty": "Medium",
+    "topic": "Algorithms",
+    "skills": [
+      "Data Structures and Algorithms",
+      "DSA",
+      "Algorithms",
+      "C++",
+      "Java"
+    ],
+    "roles": [
+      "software",
+      "backend",
+      "ai"
+    ],
+    "source": "bank"
+  },
+  {
+    "id": "q099",
+    "text": "Design a data structure for efficiently querying and updating a sliding window of values; justify its complexity.",
+    "category": "Technical",
+    "difficulty": "Hard",
+    "topic": "Algorithms",
+    "skills": [
+      "Data Structures and Algorithms",
+      "DSA",
+      "Algorithms",
+      "C++",
+      "Java"
+    ],
+    "roles": [
+      "software",
+      "backend",
+      "ai"
+    ],
+    "source": "bank"
+  },
+  {
+    "id": "q100",
+    "text": "What is encapsulation and how does it help organize code?",
+    "category": "Technical",
+    "difficulty": "Easy",
+    "topic": "Object-oriented programming",
+    "skills": [
+      "Object-Oriented Programming",
+      "OOP",
+      "Java",
+      "C++",
+      "Python"
+    ],
+    "roles": [
+      "software",
+      "backend"
+    ],
+    "source": "bank"
+  },
+  {
+    "id": "q101",
+    "text": "How would you decide between inheritance and composition when designing related classes?",
+    "category": "Technical",
+    "difficulty": "Medium",
+    "topic": "Object-oriented programming",
+    "skills": [
+      "Object-Oriented Programming",
+      "OOP",
+      "Java",
+      "C++",
+      "Python"
+    ],
+    "roles": [
+      "software",
+      "backend"
+    ],
+    "source": "bank"
+  },
+  {
+    "id": "q102",
+    "text": "How would you refactor a class hierarchy with tight coupling while preserving backward-compatible behavior?",
+    "category": "Technical",
+    "difficulty": "Hard",
+    "topic": "Object-oriented programming",
+    "skills": [
+      "Object-Oriented Programming",
+      "OOP",
+      "Java",
+      "C++",
+      "Python"
+    ],
+    "roles": [
+      "software",
+      "backend"
+    ],
+    "source": "bank"
+  },
+  {
+    "id": "q103",
+    "text": "What is the purpose of an HTTP API endpoint?",
+    "category": "Technical",
+    "difficulty": "Easy",
+    "topic": "API design",
+    "skills": [
+      "FastAPI",
+      "REST",
+      "API",
+      "Python",
+      "Flask",
+      "Django"
+    ],
+    "roles": [
+      "backend",
+      "software"
+    ],
+    "source": "bank"
+  },
+  {
+    "id": "q104",
+    "text": "How would you design an API endpoint with clear validation and useful error responses?",
+    "category": "Technical",
+    "difficulty": "Medium",
+    "topic": "API design",
+    "skills": [
+      "FastAPI",
+      "REST",
+      "API",
+      "Python",
+      "Flask",
+      "Django"
+    ],
+    "roles": [
+      "backend",
+      "software"
+    ],
+    "source": "bank"
+  },
+  {
+    "id": "q105",
+    "text": "How would you design idempotent API operations for retrying clients while preventing duplicate writes?",
+    "category": "Technical",
+    "difficulty": "Hard",
+    "topic": "API design",
+    "skills": [
+      "FastAPI",
+      "REST",
+      "API",
+      "Python",
+      "Flask",
+      "Django"
+    ],
+    "roles": [
+      "backend",
+      "software"
+    ],
+    "source": "bank"
+  },
+  {
+    "id": "q106",
+    "text": "What is the purpose of state in an interactive user interface?",
+    "category": "Technical",
+    "difficulty": "Easy",
+    "topic": "Frontend",
+    "skills": [
+      "React",
+      "JavaScript",
+      "HTML",
+      "CSS",
+      "Streamlit",
+      "Frontend"
+    ],
+    "roles": [
+      "frontend",
+      "software"
+    ],
+    "source": "bank"
+  },
+  {
+    "id": "q107",
+    "text": "How would you make a web form accessible and robust to invalid input?",
+    "category": "Technical",
+    "difficulty": "Medium",
+    "topic": "Frontend",
+    "skills": [
+      "React",
+      "JavaScript",
+      "HTML",
+      "CSS",
+      "Streamlit",
+      "Frontend"
+    ],
+    "roles": [
+      "frontend",
+      "software"
+    ],
+    "source": "bank"
+  },
+  {
+    "id": "q108",
+    "text": "How would you investigate a frontend performance regression while preserving accessibility and state consistency?",
+    "category": "Technical",
+    "difficulty": "Hard",
+    "topic": "Frontend",
+    "skills": [
+      "React",
+      "JavaScript",
+      "HTML",
+      "CSS",
+      "Streamlit",
+      "Frontend"
+    ],
+    "roles": [
+      "frontend",
+      "software"
+    ],
+    "source": "bank"
+  },
+  {
+    "id": "q109",
+    "text": "What is the difference between a process and a thread?",
+    "category": "Technical",
+    "difficulty": "Easy",
+    "topic": "Operating systems",
+    "skills": [
+      "Operating Systems",
+      "OS",
+      "Threads",
+      "Linux"
+    ],
+    "roles": [
+      "software",
+      "backend"
+    ],
+    "source": "bank"
+  },
+  {
+    "id": "q110",
+    "text": "How can a race condition occur, and how can synchronization prevent it?",
+    "category": "Technical",
+    "difficulty": "Medium",
+    "topic": "Operating systems",
+    "skills": [
+      "Operating Systems",
+      "OS",
+      "Threads",
+      "Linux"
+    ],
+    "roles": [
+      "software",
+      "backend"
+    ],
+    "source": "bank"
+  },
+  {
+    "id": "q111",
+    "text": "How would you reason about deadlock and starvation in a multithreaded producer-consumer system?",
+    "category": "Technical",
+    "difficulty": "Hard",
+    "topic": "Operating systems",
+    "skills": [
+      "Operating Systems",
+      "OS",
+      "Threads",
+      "Linux"
+    ],
+    "roles": [
+      "software",
+      "backend"
+    ],
+    "source": "bank"
+  },
+  {
+    "id": "q112",
+    "text": "How would you identify missing values in a dataset?",
+    "category": "Technical",
+    "difficulty": "Easy",
+    "topic": "Data analysis",
+    "skills": [
+      "Pandas",
+      "NumPy",
+      "Data Analysis",
+      "Statistics",
+      "Python"
+    ],
+    "roles": [
+      "data",
+      "ai"
+    ],
+    "source": "bank"
+  },
+  {
+    "id": "q113",
+    "text": "How would you choose between mean, median and another imputation strategy?",
+    "category": "Technical",
+    "difficulty": "Medium",
+    "topic": "Data analysis",
+    "skills": [
+      "Pandas",
+      "NumPy",
+      "Data Analysis",
+      "Statistics",
+      "Python"
+    ],
+    "roles": [
+      "data",
+      "ai"
+    ],
+    "source": "bank"
+  },
+  {
+    "id": "q114",
+    "text": "How would you evaluate whether a reported trend is robust to sampling bias, missingness and measurement uncertainty?",
+    "category": "Technical",
+    "difficulty": "Hard",
+    "topic": "Data analysis",
+    "skills": [
+      "Pandas",
+      "NumPy",
+      "Data Analysis",
+      "Statistics",
+      "Python"
+    ],
+    "roles": [
+      "data",
+      "ai"
+    ],
+    "source": "bank"
+  },
+  {
+    "id": "q115",
+    "text": "What is the difference between a Git commit and a Git push?",
+    "category": "Technical",
+    "difficulty": "Easy",
+    "topic": "Git and testing",
+    "skills": [
+      "Git",
+      "Unit Testing",
+      "Testing",
+      "CI/CD"
+    ],
+    "roles": [
+      "software",
+      "backend",
+      "frontend",
+      "ai",
+      "data"
+    ],
+    "source": "bank"
+  },
+  {
+    "id": "q116",
+    "text": "How would you design unit tests for a function that reads a file?",
+    "category": "Technical",
+    "difficulty": "Medium",
+    "topic": "Git and testing",
+    "skills": [
+      "Git",
+      "Unit Testing",
+      "Testing",
+      "CI/CD"
+    ],
+    "roles": [
+      "software",
+      "backend",
+      "frontend",
+      "ai",
+      "data"
+    ],
+    "source": "bank"
+  },
+  {
+    "id": "q117",
+    "text": "How would you design a regression test and rollout strategy for a refactor of a widely used service?",
+    "category": "Technical",
+    "difficulty": "Hard",
+    "topic": "Git and testing",
+    "skills": [
+      "Git",
+      "Unit Testing",
+      "Testing",
+      "CI/CD"
+    ],
+    "roles": [
+      "software",
+      "backend",
+      "frontend",
+      "ai",
+      "data"
+    ],
+    "source": "bank"
+  },
+  {
+    "id": "q118",
+    "text": "What is the difference between HTTP and HTTPS?",
+    "category": "Technical",
+    "difficulty": "Easy",
+    "topic": "Networking",
+    "skills": [
+      "Computer Networks",
+      "Networking",
+      "HTTP"
+    ],
+    "roles": [
+      "backend",
+      "software"
+    ],
+    "source": "bank"
+  },
+  {
+    "id": "q119",
+    "text": "How would you diagnose whether a failed request is caused by DNS, network connectivity or application logic?",
+    "category": "Technical",
+    "difficulty": "Medium",
+    "topic": "Networking",
+    "skills": [
+      "Computer Networks",
+      "Networking",
+      "HTTP"
+    ],
+    "roles": [
+      "backend",
+      "software"
+    ],
+    "source": "bank"
+  },
+  {
+    "id": "q120",
+    "text": "How would you design a client retry policy that avoids amplifying an overloaded downstream service?",
+    "category": "Technical",
+    "difficulty": "Hard",
+    "topic": "Networking",
+    "skills": [
+      "Computer Networks",
+      "Networking",
+      "HTTP"
+    ],
+    "roles": [
+      "backend",
+      "software"
+    ],
+    "source": "bank"
+  }
+]

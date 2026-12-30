@@ -23,6 +23,8 @@ def render():
             interview_type = st.selectbox("Interview type", types,
                                            index=types.index(existing.get("interview_type", "Technical")))
             st.selectbox("Answer mode", ["Text"], help="Voice input will be added later.")
+            if st.session_state.interview_session is not None:
+                st.caption("Confirming preferences again will reset your current practice session.")
             submit = st.form_submit_button("Confirm interview preferences", type="primary")
         if submit:
             prefs = {"difficulty": difficulty, "interview_type": interview_type, "answer_mode": "Text"}
@@ -33,7 +35,7 @@ def render():
             except Exception as exc:
                 backend_error(exc)
         if st.session_state.interview_config is not None:
-            st.info("Your preparation is ready. Question generation and AI evaluation are not implemented yet.")
+            st.info("Your preparation is ready. Start a text interview with questions tailored to your profile. Evaluation will be added later.")
             if st.session_state.saved_profile is None:
                 st.caption("Saving creates a local profile file containing personal information. Keep data/private/ out of Git.")
                 if st.button("Save confirmed profile", key="save-profile"):
@@ -45,6 +47,8 @@ def render():
                         backend_error(exc)
             else:
                 st.success("Your current confirmed profile is saved.")
+            if st.button("Start mock interview", type="primary", key="setup-interview"):
+                go_to("interview")
             if st.button("View preparation progress", key="setup-progress"):
                 go_to("progress")
     with right:

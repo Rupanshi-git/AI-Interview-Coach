@@ -4,7 +4,7 @@ import streamlit as st
 from frontend.components.navigation import render_navigation
 from frontend.utils.session_state import initialize_state
 from frontend.components.ui import load_styles
-from frontend.views import home, resume_upload, candidate_review, interview_setup, progress
+from frontend.views import home, resume_upload, candidate_review, interview_setup, progress, mock_interview
 
 st.set_page_config(
     page_title="AI Interview Coach",
@@ -23,6 +23,7 @@ PAGES = {
     "review": candidate_review.render,
     "setup": interview_setup.render,
     "progress": progress.render,
+    "interview": mock_interview.render,
 }
 
 PAGES.get(st.session_state.page, home.render)()

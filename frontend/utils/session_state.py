@@ -10,6 +10,7 @@ DEFAULTS = {
     "candidate": None,
     "interview_config": None,
     "saved_profile": None,
+    "interview_session": None,
 }
 
 def initialize_state():
@@ -26,6 +27,7 @@ def accept_resume(result, filename):
     st.session_state.resume_result = result
     st.session_state.resume_filename = filename
     st.session_state.resume_version += 1
+    clear_interview()
     for key in ("review_data", "candidate", "interview_config", "saved_profile"):
         st.session_state[key] = None
 
@@ -34,11 +36,19 @@ def accept_review(review_data, candidate):
     st.session_state.candidate = candidate
     st.session_state.interview_config = None
     st.session_state.saved_profile = None
+    clear_interview()
 
 def accept_setup(candidate, config):
     st.session_state.candidate = candidate
     st.session_state.interview_config = config
     st.session_state.saved_profile = None
+    clear_interview()
+
+def clear_interview():
+    st.session_state.interview_session = None
+    for key in list(st.session_state.keys()):
+        if isinstance(key, str) and key.startswith("answer-"):
+            del st.session_state[key]
 
 def clear_session():
     """Clear private session data, not any intentionally saved disk profiles."""
