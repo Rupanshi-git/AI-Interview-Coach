@@ -50,4 +50,6 @@ def render():
                     st.caption("No answered questions to score.")
             if st.button("View results and feedback", key="progress-results"):
                 go_to("results")
-        st.caption("Only the current session is shown. Historical progress tracking is not implemented yet.")
+        st.caption("Only the current session is shown here. Save a report to review historical performance.")
+        if st.button("Open performance studio", key="progress-history"):
+            go_to("history")

@@ -184,3 +184,35 @@ button:focus-visible, input:focus-visible, textarea:focus-visible { outline: 3px
 }
 @media (max-width:760px) {.score-ring {width:175px;}.st-key-evaluation-hero {border-radius:18px;}}
 @media (prefers-reduced-motion:reduce) {[class*="st-key-dimension-"]:hover {transform:none;}}
+
+/* Phase 5 — a real, persistent performance studio. */
+.st-key-feature-history {background:linear-gradient(120deg,#eae2f8,#f8f2e8);min-height:0;}
+.st-key-history-hero {
+  background:radial-gradient(ellipse at top right,#e9dcfa 0,transparent 57%),
+             linear-gradient(125deg,#fffbf2,#f4effb);
+  border:1px solid #e1d4ec;border-radius:27px;
+  box-shadow:var(--shadow);padding:clamp(1rem,2.6vw,2rem);
+}
+[class*="st-key-history-kpi-"], .st-key-history-save, .st-key-history-empty,
+.st-key-history-trend,.st-key-history-dimensions,.st-key-history-topics,
+.st-key-history-focus,.st-key-history-records {
+  background:#ffffffed;border:1px solid var(--border);border-radius:22px;
+  box-shadow:var(--shadow);padding:clamp(.8rem,1.6vw,1.35rem);
+  transition:transform .22s ease,box-shadow .22s ease;
+}
+.st-key-history-kpi-sessions {background:#ece3fa;}
+.st-key-history-kpi-average {background:#fbf0df;}
+.st-key-history-kpi-best {background:#eaf1e4;}
+.st-key-history-kpi-change {background:#f0e8fa;}
+.st-key-history-focus {background:#fcf4e7;}
+.st-key-history-save {background:#f5eefb;margin-top:.6rem;}
+.st-key-history-empty {background:linear-gradient(120deg,#f0e7fa,#fffaef);}
+[class*="st-key-history-kpi-"] [data-testid="stMetricValue"] {
+  font-size:clamp(1.1rem,2vw,1.8rem);white-space:normal;overflow-wrap:anywhere;
+}
+@media (hover:hover) and (pointer:fine) {
+  [class*="st-key-history-kpi-"]:hover {transform:translateY(-3px);box-shadow:0 16px 32px #62419a20;}
+}
+@media (prefers-reduced-motion:reduce) {
+  [class*="st-key-history-kpi-"]:hover {transform:none;}
+}

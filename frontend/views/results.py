@@ -5,6 +5,7 @@ from backend.models.evaluation import DIMENSION_LABELS, WEIGHTS, LOCAL_EVALUATIO
 from backend.services.evaluation_service import EvaluationService
 from frontend.components.ui import page_heading, unavailable
 from frontend.utils.session_state import go_to
+from frontend.components.history_save import render_save_history
 
 def _plain(value):
     st.html(f'<div class="report-copy">{escape(str(value))}</div>')
@@ -60,12 +61,14 @@ def render():
         with st.container(key="evaluation-empty"):
             st.subheader("No answered questions")
             st.write(f"{report.skipped_count} questions were skipped. No coaching score has been assigned.")
+            render_save_history(interview, report)
             if st.button("Return to interview summary", type="primary", key="results-back"):
                 go_to("interview")
         return
     _dashboard(report)
     _question_feedback(interview, report)
     _optional_evaluation(interview, report)
+    render_save_history(interview, report)
     if st.button("Back to interview summary", key="results-back"):
         go_to("interview")
     if st.button("View preparation progress", key="results-progress"):

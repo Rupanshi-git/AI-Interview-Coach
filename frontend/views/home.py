@@ -47,6 +47,7 @@ def render():
         feature_card("◈", "Mock interviews", "A focused room for answering and reviewing interview questions.", "Available", "interview", "interview")
     with c:
         feature_card("↗", "AI feedback", "Review coaching scores, strengths and concrete next steps.", "Available", "feedback", "results")
+    feature_card("↗", "Performance studio", "Save your coaching indicators and revisit your practice history.", "Available", "history", "history")
     with st.container(key="journey"):
         st.subheader("Your preparation journey")
         st.write("Upload your resume → Review your profile → Configure your interview → Practise → Review feedback")

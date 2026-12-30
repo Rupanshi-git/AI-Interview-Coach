@@ -15,6 +15,7 @@ def render_navigation():
             ("interview", "Mock interview"),
             ("results", "Results & feedback"),
             ("progress", "Preparation progress"),
+            ("history", "Performance studio"),
         ]
         for page, title in pages:
             if st.button(
@@ -24,9 +25,9 @@ def render_navigation():
             ):
                 go_to(page)
         st.divider()
-        st.caption("Local mode keeps practice in this session; saving a profile writes it to disk.")
+        st.caption("Practice stays in this session unless you save a profile or interview summary.")
         with st.expander("Privacy controls"):
-            st.write("Clear your current resume, draft profile, interview questions, answers and evaluation report. Profiles already saved to disk will not be deleted.")
+            st.write("Clear your current resume, draft profile, interview questions, answers and evaluation report. Saved profiles and interview history will not be deleted. Manage saved interviews in Performance studio.")
             if st.button("Clear session", key="clear-session"):
                 clear_session()
                 st.rerun()
